@@ -125,7 +125,42 @@
 | It's Been So Long | The Living Tombstone | 2015 | [YouTube](https://youtu.be/gk-aCL6eyGc) |
 | I Got No time | The Living Tombstone | 2016 | [YouTube](https://youtu.be/YREhVveHq9k) |
 | Show Yourself | CG5 | Sep 17, 2020 | [YouTube](https://youtu.be/6yvfU8xK_VQ) |
-| I Miss the Misery | Halestorm | | |
+| I Miss the Misery | Halestorm | 2012 | |
+| Waka Waka (This Time For Africa) [EN, ES] | Shakira & Freshlyground | 2010 | |
+| Girls Like You | Maroon 5 & Cardi B | | |
+| Memories | Maroon 5 |
+| Smooth Criminal | Michael Jackson |
+| Billie Jean | Micheal Jackson |
+| You Belong With Me | Taylor Swift |
+| See You Again | Wiz Khalifa & Charlie Puth |
+| 1-800-273-8255 | Logic, Alessia Cara, Khalid |
+| Sunflower | Post Malone, Swae Lee |
+| Stressed Out | twenty one pilots |
+| Alone | Marshmello |
+| Old Town Road | Lil Nas X |
+| Uptown Funk | Mark Ronson & Bruno Mars |
+| We Don't Talk Anymore | Charlie Puth & Selena Gomez |
+| Counting Stars | OneRepublic |
+| A Thousand Years | Christina Perri |
+| Symphony | Clean Bandit & Zara Larsson |
+| Sugar | Maroon 5 |
+| Shape of You | Ed Sheeran |
+| Havana | Camila Cabello & Young Thug |
+| Let Her Go | Passenger |
+| Perfect | Ed Sheeran |
+| Happier | Marshmello & Bastille |
+| Señorita | Shawn Mendes & Camila Cabello |
+| Without Me | Halsey |
+| Faded | Alan Walker |
+| Blinding Lights | The Weeknd |
+| Run Away With Me | Carly Rae Jepsen |
+| Snow (Hey Oh) | Red Hot Chili Peppers |
+| King | Years & Years |
+| I Need My Girl | The National |
+| Anywhere | Rita Ora |
+| Perfect Strangers | Jonas Blue & JP Cooper |
+| "Major Tom - Coming Home" | Peter Schilling |
+| Stay | Zedd, Alessia Cara |
 
 #### Covers / Live / Mashups
 
@@ -133,8 +168,8 @@
 | ----- | --------- | ------------ | -------- | ------------ |
 | Just give me a reason | Pink & Nate Russ | Megan Nicole, Jason Chen |  |  |
 | Beat It | Michael Jackson | Fall Out Boy |
-| It's Been So Long (FNAF Remix/Cover) | The Living Tombstone | CG5 | Apr 24, 2020 (YouTube) | [YouTube](https://youtu.be/3HrBcQwJjhg) |
-| Discord (Remix/Cover) | Eurobeat Brony | CG5 ft. DAGames & RichaddEB | 2019 | [YouTube](https://youtu.be/WcOXmr4yxWE) |
+| Moves Like Jagger (as Screw the Nether) | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
+
 
 ### 1997
 
@@ -143,6 +178,7 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | Brimful of Asha | Cornershop | 1997 | [Spotify](https://open.spotify.com/track/3Zh5cecN8TqelTN30SJUww) |
+| Bitter Sweet Symphony | The Verve | 1997 | [Spotify](https://open.spotify.com/track/57iDDD9N9tTWe75x6qhStw)
 
 #### Covers / Live / Mashups
 
@@ -202,6 +238,21 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | Brave | Sara Bareilles | May 14, 2013 | [YouTube](https://youtu.be/QUQsqBqxoR4) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+
+### 2014
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| Ghost | Ella Henderson | Apr 23, 2014 | [YouTube](https://youtu.be/tA8AfQaUnXM) |
+| Diggy Diggy Hole | The Yogscast | Jul 11, 2014 | [YouTube](https://youtu.be/ytWz0qVvBZ0) |
 
 #### Covers / Live / Mashups
 
@@ -275,8 +326,8 @@
 | ----- | --------- | -------- | ------------ |
 | I can't get enough | benny blanco, Selena Gomez, J Balvin, Tainy | Feb 28, 2019 | [YouTube](https://youtu.be/Tztc73r8348) |
 | Higher Love | Whitney Houston & Kygo | Jun 28, 2020 | [YouTube](https://youtu.be/JR49dyo-y0E) |
-| 100 Bad Days | AJR | 2019 |  |
-| Little Rover | The Stupendium | Feb 23, 2019 |  |
+| 100 Bad Days | AJR | 2019 | [YouTube](https://youtu.be/2c4dB52ehAE) |
+| Little Rover | The Stupendium | Feb 23, 2019 | [YouTube](https://youtu.be/SumgbxvEV04) |
 | Memories | Maroon 5 | Sep 20, 2019 | [YouTube](https://youtu.be/SlPhMPnQ58k) |
 | Someone You Loved | Lewis Capaldi | 2019 | [Spotify](https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf) |
 | Dance Monkey | Tones And I | May 10, 2019 | [YouTube](https://youtu.be/q0hyYWKXF0Q) |
@@ -287,7 +338,12 @@
 | ----- | --------- | ------------ | -------- | ------------ |
 | Higher Love (Live Lounge Cover) | Whitney Houston & Kygo | Mark Ronson ft. YEBBA | Sep 19, 2019 | [YouTube](https://youtu.be/BgLJzvjjk4I) |
 | Strangers (Glastonbury) | Sigrid | ~ | 2019 | [YouTube](https://youtu.be/oEC6zOhHydI) |
-| Party In The USA / Old Town Road / Panini | Miley Cyrus, Billy Ray Cyrus & Lil Nas X | ~ | 2019 |  |
+| Party In The USA / Old Town Road / Panini | Miley Cyrus, Billy Ray Cyrus & Lil Nas X | ~ | 2019 | [YouTube](https://youtu.be/4GbZGloCM8M) |
+| We Can't Stop | Miley Cyrus | Miley Cyrus ft. Charlie XCX | May 26, 2019 | [YouTube](https://youtu.be/u6pTRxl7h8g) |
+| Wrecking Ball | Miley Cyrus | ~ | Jun 30, 2019 | [YouTube](https://youtu.be/aVofPIGwEnA) |
+| It's Been So Long (FNAF Remix/Cover) | The Living Tombstone | CG5 | Apr 24, 2020 | [YouTube](https://youtu.be/3HrBcQwJjhg) |
+| Discord (Remix/Cover) | Eurobeat Brony | CG5 ft. DAGames & RichaddEB | Feb 1, 2019 | [YouTube](https://youtu.be/WcOXmr4yxWE) |
+| Fallen Kingdom | CaptainSparklez & TryHardNinja | CG5 | Aug 21, 2019 | [YouTube](https://youtu.be/gpd1zDtvd1U) |
 
 ### 2020
 
@@ -308,3 +364,29 @@
 ## Shows (/shows/:year/:??/:title)
 
 ## People (/people/:year/:name)
+
+1. Name
+2. Date of Birth (DoB) / Date of Creation (DoC)
+3. Main Contribution?
+
+### ~
+
+- Adele
+- Arctic Monkeys (Group)
+- Avicii
+- Bastile (Group)
+- The Beatles (Group)
+- Bruno Mars
+- The Chainsmokers (Group)
+- Coldplay (Group)
+- Ed Sheeran
+- Ella Henderson
+- Green Day (Group)
+- Imagine Dragons (Group)
+- The Killers (Group)
+- Labrinth
+- Madonna
+- Muse (Group)
+- OneRepublic (Group)
+- Rihanna
+- Snow Patrol (Group)
