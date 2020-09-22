@@ -1,0 +1,310 @@
+*Index by release date. If `nil` or blank, move to the end of the table.*
+
+## Books (/books/:year/:??/:title)
+
+## Content Creator (/??/:year/:creator/:??)
+
+*Seperate to the `/people` category to list specific set of content*
+
+## Events (/events/:year/:venue)
+
+### 2019
+
+| Title | Organizer |
+| ----- | --------- |
+| Glastonbury | BBC Music |
+
+### 2020
+
+| Title | Organizer |
+| ----- | --------- |
+| Radio 1's Big Weekend | BBC Radio 1 |
+| VMAs | MTV |
+
+## Games (/games/:year/:(developer|publisher)/:title)
+
+<!--
+| Title | Developer | Publisher | Released | Platform(s) |
+| ----- | --------- | --------- | -------- | ----------- |
+|  |  |  |  |  |
+-->
+
+### 2015
+
+| Title | Developer | Publisher | Released | Platform(s) |
+| ----- | --------- | --------- | -------- | ----------- |
+| Undertale | Toby Fox | ~ | Sep 15, 2020 | [Steam](https://s.team/a/391540/) |
+
+## Films (/films/:year/:(director|publisher|studio)/:title)
+
+## Music (/music/:year/:artist/:title)
+
+<!--
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+|  |  |  |  |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+-->
+
+### ~
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| Cassy 'o | George Ezra |  |  |
+| Bilionare | Travey McCoy | | |
+| Rude | Magic |
+| Stay with me | Sam Smith |
+| Who Says | Selena Gomez & The Scene |
+| Shadows | its different ft. Miss Mary |
+| Chocolate | The 1975 |
+| Invincible | Deaf Kev |
+| I need a dollar | Aloe Black |
+| Dusk 'til Dawn | ZAYN, Sia |
+| Don't look back in anger | Oasis |
+| Issues | Julia Michaels |
+| Geronimo | Sheppard |
+| The Scientist | Coldplay |
+| Higher Love | Steve Winwood | May 30, 1986 |
+| Read all about it | Prof. Green, Emeli Sande |
+| Dance with me tonight | Olly Murs |
+| Mr. A | The Hoostiers |
+| Vincent | Don McLean | Oct 24, 1971 |
+| Vincent | Ellie Goulding |
+| Here comes the sun | The beatles |
+| Lego House | Ed Sheeran |
+| Just give me a reason | Pink & Nate Russ |
+| All Star | Smash Mouth |
+| Levels | Avicii |
+| One Call Away | Charlie Puth |
+| Senorita | Shawn Mendes & Camila Cabello |
+| Treat you better | Shawn Mendes |
+| We are one | Pitbull & ... |
+| Paradise | Coldplay |
+| Mr Brightside | The Killers |
+| Fireflies | Owl City |
+| Good Time | Owl City, Carly Ray Jespen |
+| Attention | Charlie Puth |
+| Wonder | Emeil Sande |
+| Twilight | Cover Drive |
+| Lean On | Major Lazer, MO, DJ Snake |
+| Want You Back | Cher Lloyd | | [YouTube](https://youtu.be/LPgvNlrBfb0) |
+| Come On Eileen | Dexy's Midnight Runners | 1982 | [YouTube](https://youtu.be/GbpnAGajyMc) |
+| Girls Just Want To Have Fun | Cyndi Lauper | 1983 | [Spotify](https://open.spotify.com/track/4y1LsJpmMti1PfRQV9AWWe) |
+| Material Girl | Madonna | 1984 | [Spotify](https://open.spotify.com/track/22sLuJYcvZOSoLLRYev1s5) |
+| Let's Dance | David Bowie | 1983 |
+| The Man Who Sold The World | David Bowie | 1970 |
+| Heroes | David Bowie | 1977 |
+| Wake Me Up Before You Go-Go | Wham! |
+| Beat It | Michael Jackson |
+| Another One Bites The Dust | Queen |
+| It's Raining Men | The Weather Girls |
+| Gimme! Gimme! Gimme! | ABBA |
+| September | Earth, Wind & Fire |
+| Dancing Queen | ABBA |
+| I'm Still Standing | Elton John |
+| Rasputin | Boney M. |
+| Rivers of Babylon | Boney M. |
+| One Vision (Iron Eagle) | Queen |
+| The Chain | Fleetwood Mac |
+| Nothing Breaks Like a Heart | Mark Ronson ft. Miley Cyrus |
+| Departure (NCS Release) | Ezgod ft. evOke |
+| Died in Your Arms Tonight | Cutting Crew | Jul 25, 1986 | [YouTube](https://youtu.be/6dOwHzCHfgA) |
+| Africa | Toto | May 10, 1982 | [YouTube](https://youtu.be/FTQbiNvZqaY) |
+| Nothing's Gonna Stop Us Now | Starship |
+| Eye of the Tiger | Survivor |
+| Jump | Van Halen |
+| It's Been So Long | The Living Tombstone | 2015 | [YouTube](https://youtu.be/gk-aCL6eyGc) |
+| I Got No time | The Living Tombstone | 2016 | [YouTube](https://youtu.be/YREhVveHq9k) |
+| Show Yourself | CG5 | Sep 17, 2020 | [YouTube](https://youtu.be/6yvfU8xK_VQ) |
+| I Miss the Misery | Halestorm | | |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+| Just give me a reason | Pink & Nate Russ | Megan Nicole, Jason Chen |  |  |
+| Beat It | Michael Jackson | Fall Out Boy |
+| It's Been So Long (FNAF Remix/Cover) | The Living Tombstone | CG5 | Apr 24, 2020 (YouTube) | [YouTube](https://youtu.be/3HrBcQwJjhg) |
+| Discord (Remix/Cover) | Eurobeat Brony | CG5 ft. DAGames & RichaddEB | 2019 | [YouTube](https://youtu.be/WcOXmr4yxWE) |
+
+### 1997
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| Brimful of Asha | Cornershop | 1997 | [Spotify](https://open.spotify.com/track/3Zh5cecN8TqelTN30SJUww) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+
+### 2009
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| Love Song | Sara Bareilles | Nov 8, 2009 | [YouTube](https://youtu.be/qi7Yh16dA0w) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+
+### 2010
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| My Happy Ending | Avril Lavigne | Mar 9, 2010 | [YouTube](https://youtu.be/s8QYxmpuyxg) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+
+### 2011
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| What The Hell | Avril Lavgine | Jan 21, 2011 | [YouTube](https://youtu.be/tQmEd_UeeIk) |
+| Stronger (What Doesn't Kill You) | Kelly Clarkson | Dec 14, 2011 | [YouTube](https://youtu.be/Xn676-fLq7I)) |
+| Without You | David Guetta ft. Usher | Oct 14, 2011 (YouTube) | [YouTube](https://youtu.be/jUe8uoKdHao) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+| Come On Eileen (Live Cover) |  | Sugarland & Sara Bareilles | Aug 1, 2011 (YouTube) | [YouTube]() |
+| Without You | David Guetta ft. Usher | Megan Nicole | Nov 21, 2011 (YouTube) | [YouTube]() |
+
+### 2013
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| Brave | Sara Bareilles | May 14, 2013 | [YouTube](https://youtu.be/QUQsqBqxoR4) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+
+### 2015
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| Fight Song | Rachel Platten | Feb 19, 2015 | [YouTube](https://youtu.be/xo1VInw-SKc) |
+| Waiting For Love | Avicii | May 22, 2015 | [YouTube](https://youtu.be/cHHLHGNpCSA) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+
+### 2016
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| How Far I'll Go | Alessia Cara (via Disney Music) | Nov 3, 2016 | [YouTube](https://youtu.be/ZNra8eK0K6k) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+| Brave (The RED Tour) | Sara Bareilles | Taylor Swift & Sara Bareilles | 25th Dec, 2016 (Upload Date) | [YouTube](https://youtu.be/eZgc8-ry3rc) |
+
+### 2017
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| Coffee | Beabadoobee | 2017 (Spotify); Mar 26, 2020 (YouTube) | [YouTube](https://youtu.be/C6CeA6vRtW4) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+
+### 2018
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| High Hopes | Panic! at the Disco | May 23, 2018 | [YouTube](https://youtu.be/IPXIgEAGe4U) |
+| Head Above Water | Avril Lavigne | Sep 27, 2018 | [YouTube](https://youtu.be/EKF6ghfcQic) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+|  |  |  |  |  |
+
+### 2019
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| I can't get enough | benny blanco, Selena Gomez, J Balvin, Tainy | Feb 28, 2019 | [YouTube](https://youtu.be/Tztc73r8348) |
+| Higher Love | Whitney Houston & Kygo | Jun 28, 2020 | [YouTube](https://youtu.be/JR49dyo-y0E) |
+| 100 Bad Days | AJR | 2019 |  |
+| Little Rover | The Stupendium | Feb 23, 2019 |  |
+| Memories | Maroon 5 | Sep 20, 2019 | [YouTube](https://youtu.be/SlPhMPnQ58k) |
+| Someone You Loved | Lewis Capaldi | 2019 | [Spotify](https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf) |
+| Dance Monkey | Tones And I | May 10, 2019 | [YouTube](https://youtu.be/q0hyYWKXF0Q) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+| Higher Love (Live Lounge Cover) | Whitney Houston & Kygo | Mark Ronson ft. YEBBA | Sep 19, 2019 | [YouTube](https://youtu.be/BgLJzvjjk4I) |
+| Strangers (Glastonbury) | Sigrid | ~ | 2019 | [YouTube](https://youtu.be/oEC6zOhHydI) |
+| Party In The USA / Old Town Road / Panini | Miley Cyrus, Billy Ray Cyrus & Lil Nas X | ~ | 2019 |  |
+
+### 2020
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+| Death Bed (Coffee for Your Head) | Powfu, Beabadoobee | 8th Feb, 2020 | [YouTube](https://youtu.be/jJPMnTXl63E) |
+| Bang! | AJR | 2020 | [YouTube](https://youtu.be/4THFRpw68oQ) |
+
+#### Covers / Live / Mashups
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+| Radio 1 Dance Weekend Mashup | Becky Hill ft. Various Artists | Becky Hill | Aug 1, 2020 | [YouTube](https://youtu.be/fvBhgaWHCsw) |
+| Blinding Lights (2020 VMAs) | The Weeknd | ~ | Aug 31, 2020 | [YouTube](https://youtu.be/zFzwgFO2bsg) |
+
+## Shows (/shows/:year/:??/:title)
+
+## People (/people/:year/:name)
