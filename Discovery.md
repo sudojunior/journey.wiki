@@ -128,18 +128,17 @@
 | I Miss the Misery | Halestorm | 2012 | |
 | Waka Waka (This Time For Africa) [EN, ES] | Shakira & Freshlyground | 2010 | |
 | Girls Like You | Maroon 5 & Cardi B | | |
-| Memories | Maroon 5 |
 | Smooth Criminal | Michael Jackson |
 | Billie Jean | Micheal Jackson |
 | You Belong With Me | Taylor Swift |
 | See You Again | Wiz Khalifa & Charlie Puth |
 | 1-800-273-8255 | Logic, Alessia Cara, Khalid |
-| Sunflower | Post Malone, Swae Lee |
-| Stressed Out | twenty one pilots |
-| Alone | Marshmello |
-| Old Town Road | Lil Nas X |
+| Sunflower | Post Malone, Swae Lee | Oct 18, 2018 | [YouTube (LMV)](https://youtu.be/ApXoWvfEYVU)
+| Stressed Out | twenty one pilots | Nov 10, 2015 |
+| Alone | Marshmello | May 13, 2016 |
+| Old Town Road | Lil Nas X ft. Billy Ray Cyrus | Dec 3, 2018 |
 | Uptown Funk | Mark Ronson & Bruno Mars |
-| We Don't Talk Anymore | Charlie Puth & Selena Gomez |
+| We Don't Talk Anymore | Charlie Puth & Selena Gomez | May 24, 2016 | [YouTube (OMV)](https://youtu.be/3AtDnEC4zak) |
 | Counting Stars | OneRepublic |
 | A Thousand Years | Christina Perri |
 | Symphony | Clean Bandit & Zara Larsson |
@@ -161,6 +160,24 @@
 | Perfect Strangers | Jonas Blue & JP Cooper |
 | "Major Tom - Coming Home" | Peter Schilling |
 | Stay | Zedd, Alessia Cara |
+| Hello | Adele |
+| Location | Khalid |
+| Faded | Alan Walker |
+| Unforgettable | French Montana ft. Swae Lee |
+| Love the way you lie | Eminem ft. Rihanna |
+| Airplanes | B.o.B ft. Hayley Williams | Apr 10, 2010 |
+| Love me like you do | Ellie Goulding | Jan 7, 2015 |
+| Shontelle | Impossible |
+| Diamonds | Rihanna |
+| Human Nature | Michael Jackson |
+| Stay with me | Sam Smith |
+| Sugar, We're going down | Fall Out Boy |
+| Sorry | Justin Bieber |
+| Magic | Coldplay |
+| Dead | Madison Beer |
+| All My Love | Cash Cash ft. Conor Maynard |
+| Numb | Linkin Park |
+| Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
 
 #### Covers / Live / Mashups
 
