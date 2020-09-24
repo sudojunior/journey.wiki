@@ -12,3 +12,12 @@
   - Half Life 2
   - Half Life: Alyx
   - Half Life 3 (Soon:tm: - hopefully)
+- Markiplier Extended Universe (YouTube)
+  *A list of YouTube channels involved*
+  - MarkiplierGAME
+  - Jacksepticeye
+  - PewDiePie
+  - Cyndago
+  - The Game Theorists
+  - TomSka
+  - ...
