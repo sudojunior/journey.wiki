@@ -143,7 +143,7 @@
 | A Thousand Years | Christina Perri |
 | Symphony | Clean Bandit & Zara Larsson |
 | Sugar | Maroon 5 |
-| Shape of You | Ed Sheeran |
+| Shape of You | Ed Sheeran | Jan 6, 2017 | [YouTube](https://youtu.be/JGwWNGJdvx8)
 | Havana | Camila Cabello & Young Thug |
 | Let Her Go | Passenger |
 | Perfect | Ed Sheeran |
@@ -178,6 +178,7 @@
 | All My Love | Cash Cash ft. Conor Maynard |
 | Numb | Linkin Park |
 | Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
+| FRIENDS | Marshmello, Anne-Marie |
 
 #### Covers / Live / Mashups
 
@@ -186,6 +187,8 @@
 | Just give me a reason | Pink & Nate Russ | Megan Nicole, Jason Chen |  |  |
 | Beat It | Michael Jackson | Fall Out Boy |
 | Moves Like Jagger (as Screw the Nether) | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
+| Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw)
+| Don't Start Now | Dua Lipa | Walk off the Earth | Apr 10, 2020 | [YouTube](https://youtu.be/f5PX7E8I4iI) |
 
 
 ### 1997
@@ -407,3 +410,4 @@
 - OneRepublic (Group)
 - Rihanna
 - Snow Patrol (Group)
+- Walk off the Earth (Group)
