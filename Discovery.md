@@ -4,7 +4,7 @@
 
 ## Content Creator (/??/:year/:creator/:??)
 
-*Seperate to the `/people` category to list specific set of content*
+*Separate to the `/people` category to list a specific set of content*
 
 ## Events (/events/:year/:venue)
 
@@ -179,6 +179,10 @@
 | Numb | Linkin Park |
 | Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
 | FRIENDS | Marshmello, Anne-Marie |
+| POP/STARS | K/DA ft. Madison Beer, (G)I-DLE, Jaria Burns | [YouTube](https://youtu.be/UOxkGD8qRB4) |
+| Legends Never Die | Against The Current | 2017 | [YouTube](https://youtu.be/r6zIGXun57U) |
+| Good In Goodbye | Madison Beer | Jan ?, 2020 | [YouTube](https://youtu.be/rQZJsOSw1pU) |
+
 
 #### Covers / Live / Mashups
 
@@ -189,7 +193,8 @@
 | Moves Like Jagger (as Screw the Nether) | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
 | Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw)
 | Don't Start Now | Dua Lipa | Walk off the Earth | Apr 10, 2020 | [YouTube](https://youtu.be/f5PX7E8I4iI) |
-
+| Discord | Eurobeat Brony | The Living Tombstone ft. Eurobeat Brony |  | [YouTube](https://youtu.be/xPfMb50dsOk) |
+| POP/STARS (Opening Ceremony) | K/DA | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
 
 ### 1997
 
