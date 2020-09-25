@@ -29,6 +29,24 @@
 |  |  |  |  |  |
 -->
 
+*Multiple release dates are possible...*
+
+### ~
+
+| Title | Developer | Publisher | Released | Platform(s) |
+| ----- | --------- | --------- | -------- | ----------- |
+| LIMBO | Playdead | ~ | Aug 2, 2011 | [Steam](https://s.team/a/480000) |
+| Absolute Drift | Funselektor Labs Inc., FlipFly | Funselektor Labs Inc. | Jul 29, 2015 | [Steam](https://s.team/a/320140) |
+| INSIDE | Playdead | ~ | Jul 7, 2016 | [Steam](https://s.team/a/304430) |
+| Control | Remedy Entertainment | 505 Games | Aug 27, 2020 | [Steam](https://s.team/a/870780) |
+| Untitled Goose Game | House House | Panic | Sep 23, 2020 | [Steam](https://s.team/a/837470) |
+| Unrailed! | Indoor Astronaut | Daedalic Entertainment | Sep 23, 2020 | [Steam](https://s.team/a/1016920) |
+| Red Dead Redemption 2 | Rockstar Games | ~ |
+| Sea of Thieves | Rare Ltd | Xbox Games Studios | Jun 3, 2020 | [Steam](https://s.team/a/1172620) |
+| Counter-Strike: Global Offensive | Valve, Hidden Path Entertainment | Valve | 21 Aug, 2012 | [Steam](https://s.team/a/730) |
+| Grand Theft Auto V | Rockstar North | Rockstar Games | Apr 14, 2015 | [Steam](https://s.team/a/271590) |
+| Destiny | Bungie | ~ | Oct 1, 2019 | [Steam](https://s.team/a/1085660) |
+
 ### 2015
 
 | Title | Developer | Publisher | Released | Platform(s) |
