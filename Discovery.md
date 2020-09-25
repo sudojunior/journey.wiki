@@ -188,8 +188,8 @@
 | Taylor Swift | You Belong With Me |
 | Burn | Ellie Goulding |
 | Everything Has Changed | Taylor Swift ft. Ed Sheeran |
-| Before You Go | Lewis Capaldi | | [YouTube](https://youtu.be/Jtauh8GcxBY) |
-| Closer | The Chainsmokers ft. Halsey |
+| Before You Go | Lewis Capaldi | Nov 19, 2019 | [YouTube](https://youtu.be/Jtauh8GcxBY) |
+| Closer | The Chainsmokers ft. Halsey | Jul 29, 2016 | [YouTube]() |
 
 #### Covers / Live / Mashups
 
@@ -205,6 +205,7 @@
 | Moves Like Jagger -> Screw the Nether | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
 | One More Night | Maroon 5 | Alex Goot & Friends | Sep 29, 2012 | [YouTube](https://youtu.be/AZHmNcb8Krc) |
 | Titanium | David Guetta ft. Sia | Megan Nicole | Nov 4, 2012 | [YouTube](https://youtu.be/fl8G2UKgXeQ) |
+| We Don't Talk Anymore | Charlie Puth & Selena Gomez | ~ | Jul 19, 2016 | [YouTube](https://youtu.be/i_yLpCLMaKk)
 | POP/STARS (Opening Ceremony) | K/DA | ~ | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
 | Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
 | Beat It | Michael Jackson | Fall Out Boy | | |
@@ -286,6 +287,7 @@
 | ----- | --------- | ------------ | -------- | ------------ |
 | Just Give Me A Reason | Pink & Nate Russ | Megan Nicole, Jason Chen | Apr 11, 2013 | [YouTube](https://youtu.be/AG7ihOkT2YQ) |
 | Heart Attack | Demi Lovato | KHS, Sam Tsui, ATC | Apr 28, 2013 | [YouTube](https://youtu.be/jDELybyZ4oU) |
+| Mirrors | Justin Timberlake | Boyce Avenue ft. Fifth Harmony | May 12, 2013 | [YouTube](https://youtu.be/fvEZUbzqqyM) |
 | 22 | Taylor Swift | KHS, Alex Goot, Sam Tsui, Chrissy (ATC), King The Kid | Jun 8, 2013 | [YouTube](https://youtu.be/Wkecou9v_jk) |
 | Royals | Lorde | Megan Nicole and Madilyn Bailey | Oct 15, 2013 | [YouTube](https://youtu.be/U9yslccmuzQ) |
 
@@ -329,13 +331,15 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
-| Better Place | Rachel Platten | May 9, 2016 | [YouTube (OMV)](https://youtu.be/pvI9PuGorwI)
+| Better Place | Rachel Platten | May 9, 2016 | [YouTube (OMV)](https://youtu.be/pvI9PuGorwI) |
+| Closer | The Chainsmokers ft. Halsey | Jul 29, 2016 | [YouTube (OMV)](https://youtu.be/0zGcUoRlhmw) |
 | How Far I'll Go | Alessia Cara (via Disney Music) | Nov 3, 2016 | [YouTube (OMV)](https://youtu.be/ZNra8eK0K6k) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| Closer | The Chainsmokers ft. Halsey | ~ | Aug 28, 2016 | [YouTube](https://youtu.be/agFMqNB9BYM) |
 | Closer | The Chainsmokers ft. Halsey | Walk off the Earth | Aug 31, 2016 | [YouTube](https://youtu.be/H6wj2weYizI) |
 | Brave (The RED Tour) | Sara Bareilles | Taylor Swift & Sara Bareilles | 25th Dec, 2016 (Upload Date) | [YouTube Ref](https://youtu.be/eZgc8-ry3rc) |
 
