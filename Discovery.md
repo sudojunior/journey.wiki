@@ -46,7 +46,7 @@
 | ----- | --------- | -------- | ------------ |
 |  |  |  |  |
 
-#### Covers / Live / Mashups
+#### Covers / Live / Mashups / Parodies
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
@@ -195,13 +195,19 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-| Moves Like Jagger (as Screw the Nether) | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
+| Discord | Eurobeat Brony | The Living Tombstone ft. Eurobeat Brony | Jan 21, 2012 | [YouTube](https://youtu.be/xPfMb50dsOk) |
+| Call Me Maybe | Carly Rae Jepsen | Megan Nicole | Mar 23, 2012 | [YouTube](https://youtu.be/1DAh7eYoxi0) |
+| What Makes You Beautiful | One Direction | Megan Nicole | Apr 11, 2012 | [YouTube](https://youtu.be/ccYdDBRTiQU) |
+| Glad You Came | The Wanted | Megan Nicole | May 6, 2012 | [YouTube](https://youtu.be/abhzrY_Ynew) |
+| Starships | Nicki Minaj | Megan Nicole and Lindsey Stirling | Jun 10, 2012 | [YouTube](https://youtu.be/Dy7_KFcT6iA) |
+| One Thing | One Direction | Megan Nicole and Jason Chen | Jul 8, 2012 | [YouTube](https://youtu.be/_hOdfTMu4RY) |
+| Good Time | Owl City and Carly Rae Jepsen | Megan Nicole | Jul 26, 2012 | [YouTube](https://youtu.be/Dy7_KFcT6iA) |
+| Moves Like Jagger -> Screw the Nether | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
 | One More Night | Maroon 5 | Alex Goot & Friends | Sep 29, 2012 | [YouTube](https://youtu.be/AZHmNcb8Krc) |
+| Titanium | David Guetta ft. Sia | Megan Nicole | Nov 4, 2012 | [YouTube](https://youtu.be/fl8G2UKgXeQ) |
 | POP/STARS (Opening Ceremony) | K/DA | ~ | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
 | Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
-| Discord | Eurobeat Brony | The Living Tombstone ft. Eurobeat Brony |  | [YouTube](https://youtu.be/xPfMb50dsOk) |
-| Just give me a reason | Pink & Nate Russ | Megan Nicole, Jason Chen |  |  |
-| Beat It | Michael Jackson | Fall Out Boy |
+| Beat It | Michael Jackson | Fall Out Boy | | |
 
 ### 1997
 
@@ -253,8 +259,10 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | What The Hell | Avril Lavgine | Jan 21, 2011 | [YouTube](https://youtu.be/tQmEd_UeeIk) |
-| Stronger (What Doesn't Kill You) | Kelly Clarkson | Dec 14, 2011 | [YouTube](https://youtu.be/Xn676-fLq7I)) |
+| 1,000 Ships | Rachel Platten | Mar 11, 2011 | [YouTube](https://youtu.be/r61LFkzKzQQ) |
+| B-e-a-utiful | Megan Nicole | Jul 15, 2011 | [YouTube](https://youtu.be/3Rvjfm5FYHM) |
 | Without You | David Guetta ft. Usher | Oct 14, 2011 (YouTube) | [YouTube](https://youtu.be/jUe8uoKdHao) |
+| Stronger (What Doesn't Kill You) | Kelly Clarkson | Dec 14, 2011 | [YouTube](https://youtu.be/Xn676-fLq7I)) |
 
 #### Covers / Live / Mashups
 
@@ -276,8 +284,10 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| Just Give Me A Reason | Pink & Nate Russ | Megan Nicole, Jason Chen | Apr 11, 2013 | [YouTube](https://youtu.be/AG7ihOkT2YQ) |
 | Heart Attack | Demi Lovato | KHS, Sam Tsui, ATC | Apr 28, 2013 | [YouTube](https://youtu.be/jDELybyZ4oU) |
 | 22 | Taylor Swift | KHS, Alex Goot, Sam Tsui, Chrissy (ATC), King The Kid | Jun 8, 2013 | [YouTube](https://youtu.be/Wkecou9v_jk) |
+| Royals | Lorde | Megan Nicole and Madilyn Bailey | Oct 15, 2013 | [YouTube](https://youtu.be/U9yslccmuzQ) |
 
 ### 2014
 
@@ -302,6 +312,7 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | Fight Song | Rachel Platten | Feb 19, 2015 | [YouTube](https://youtu.be/xo1VInw-SKc) |
+| Escape | Megan Nicole | Mar 23, 2015 | [YouTube](https://youtu.be/hpsbUpZ621o) |
 | I Really Like You | Carly Rae Jepsen | Mar 7, 2015 (YouTube) | [YouTube](https://youtu.be/qV5lzRHrGeg) |
 | Waiting For Love | Avicii | May 22, 2015 | [YouTube](https://youtu.be/cHHLHGNpCSA) |
 | Run Away With Me | Carly Rae Jepsen | Jul 17, 2015 (YouTube) | [YouTube](https://youtu.be/TeccAtqd5K8) |
@@ -318,14 +329,15 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
-| How Far I'll Go | Alessia Cara (via Disney Music) | Nov 3, 2016 | [YouTube](https://youtu.be/ZNra8eK0K6k) |
+| Better Place | Rachel Platten | May 9, 2016 | [YouTube (OMV)](https://youtu.be/pvI9PuGorwI)
+| How Far I'll Go | Alessia Cara (via Disney Music) | Nov 3, 2016 | [YouTube (OMV)](https://youtu.be/ZNra8eK0K6k) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
 | Closer | The Chainsmokers ft. Halsey | Walk off the Earth | Aug 31, 2016 | [YouTube](https://youtu.be/H6wj2weYizI) |
-| Brave (The RED Tour) | Sara Bareilles | Taylor Swift & Sara Bareilles | 25th Dec, 2016 (Upload Date) | [YouTube](https://youtu.be/eZgc8-ry3rc) |
+| Brave (The RED Tour) | Sara Bareilles | Taylor Swift & Sara Bareilles | 25th Dec, 2016 (Upload Date) | [YouTube Ref](https://youtu.be/eZgc8-ry3rc) |
 
 ### 2017
 
@@ -333,8 +345,8 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
-| Shape of You | Ed Sheeran | Jan 6, 2017 | [YouTube](https://youtu.be/JGwWNGJdvx8) |
-| Coffee | Beabadoobee | 2017 (Spotify); Mar 26, 2020 (YouTube) | [YouTube](https://youtu.be/C6CeA6vRtW4) |
+| Shape of You | Ed Sheeran | Jan 6, 2017 | [YouTube (OMV)](https://youtu.be/JGwWNGJdvx8) |
+| Coffee | Beabadoobee | 2017 (Spotify); Mar 26, 2020 (YouTube) | [YouTube (OMV)](https://youtu.be/C6CeA6vRtW4) |
 | Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
 | Perfect | Ed Sheeran | Sep 26, 2017 | [YouTube (OMV)](https://youtu.be/2Vv-BfVoq4g) |
 
