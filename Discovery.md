@@ -127,7 +127,7 @@
 | Show Yourself | CG5 | Sep 17, 2020 | [YouTube](https://youtu.be/6yvfU8xK_VQ) |
 | I Miss the Misery | Halestorm | 2012 | |
 | Waka Waka (This Time For Africa) [EN, ES] | Shakira & Freshlyground | 2010 | |
-| Girls Like You | Maroon 5 & Cardi B | | |
+| Girls Like You | Maroon 5 & Cardi B | 2018 | [YouTube](https://youtu.be/aJOTlE1K90k) |
 | Smooth Criminal | Michael Jackson |
 | Billie Jean | Micheal Jackson |
 | You Belong With Me | Taylor Swift |
@@ -139,14 +139,11 @@
 | Old Town Road | Lil Nas X ft. Billy Ray Cyrus | Dec 3, 2018 |
 | Uptown Funk | Mark Ronson & Bruno Mars |
 | We Don't Talk Anymore | Charlie Puth & Selena Gomez | May 24, 2016 | [YouTube (OMV)](https://youtu.be/3AtDnEC4zak) |
-| Counting Stars | OneRepublic |
 | A Thousand Years | Christina Perri |
 | Symphony | Clean Bandit & Zara Larsson |
 | Sugar | Maroon 5 |
-| Shape of You | Ed Sheeran | Jan 6, 2017 | [YouTube](https://youtu.be/JGwWNGJdvx8)
 | Havana | Camila Cabello & Young Thug |
 | Let Her Go | Passenger |
-| Perfect | Ed Sheeran |
 | Happier | Marshmello & Bastille |
 | Señorita | Shawn Mendes & Camila Cabello |
 | Without Me | Halsey |
@@ -177,24 +174,34 @@
 | Dead | Madison Beer |
 | All My Love | Cash Cash ft. Conor Maynard |
 | Numb | Linkin Park |
-| Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
 | FRIENDS | Marshmello, Anne-Marie |
 | POP/STARS | K/DA ft. Madison Beer, (G)I-DLE, Jaria Burns | [YouTube](https://youtu.be/UOxkGD8qRB4) |
 | Legends Never Die | Against The Current | 2017 | [YouTube](https://youtu.be/r6zIGXun57U) |
 | Good In Goodbye | Madison Beer | Jan ?, 2020 | [YouTube](https://youtu.be/rQZJsOSw1pU) |
-
+| Summertime Sadness | Lana Del Ray |  | [YouTube](https://youtu.be/TdrL3QxjyVw) |
+| Video Games | Lana Del Ray |
+| Doin' Time | Lana Del Ray |
+| The One That Got Away | Katy Perry |
+| Unconditionally | Katy Perry |
+| Elastic Heart | Sia ft. Shia LaBeouf & Maddie Ziegler |
+| Part Of Me | Katy Perry |
+| Taylor Swift | You Belong With Me |
+| Burn | Ellie Goulding |
+| Everything Has Changed | Taylor Swift ft. Ed Sheeran |
+| Before You Go | Lewis Capaldi | | [YouTube](https://youtu.be/Jtauh8GcxBY) |
+| Closer | The Chainsmokers ft. Halsey |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| Moves Like Jagger (as Screw the Nether) | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
+| One More Night | Maroon 5 | Alex Goot & Friends | Sep 29, 2012 | [YouTube](https://youtu.be/AZHmNcb8Krc) |
+| POP/STARS (Opening Ceremony) | K/DA | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
+| Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
+| Discord | Eurobeat Brony | The Living Tombstone ft. Eurobeat Brony |  | [YouTube](https://youtu.be/xPfMb50dsOk) |
 | Just give me a reason | Pink & Nate Russ | Megan Nicole, Jason Chen |  |  |
 | Beat It | Michael Jackson | Fall Out Boy |
-| Moves Like Jagger (as Screw the Nether) | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
-| Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw)
-| Don't Start Now | Dua Lipa | Walk off the Earth | Apr 10, 2020 | [YouTube](https://youtu.be/f5PX7E8I4iI) |
-| Discord | Eurobeat Brony | The Living Tombstone ft. Eurobeat Brony |  | [YouTube](https://youtu.be/xPfMb50dsOk) |
-| POP/STARS (Opening Ceremony) | K/DA | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
 
 ### 1997
 
@@ -253,8 +260,8 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-| Come On Eileen (Live Cover) |  | Sugarland & Sara Bareilles | Aug 1, 2011 (YouTube) | [YouTube]() |
-| Without You | David Guetta ft. Usher | Megan Nicole | Nov 21, 2011 (YouTube) | [YouTube]() |
+| Come On Eileen (Live Cover) | Dexys Midnight Runners | Sugarland & Sara Bareilles | Aug 1, 2011 (YouTube) | [YouTube](https://youtu.be/TMDqkBjvdMg) |
+| Without You | David Guetta ft. Usher | Megan Nicole | Nov 21, 2011 (YouTube) | [YouTube](https://youtu.be/UcSeaPB9BRE) |
 
 ### 2013
 
@@ -263,12 +270,14 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | Brave | Sara Bareilles | May 14, 2013 | [YouTube](https://youtu.be/QUQsqBqxoR4) |
+| Counting Stars | OneRepublic | June 14, 2013 | [YouTube (OMV)](https://youtu.be/hT_nvWreIhg) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-|  |  |  |  |  |
+| Heart Attack | Demi Lovato | KHS, Sam Tsui, ATC | Apr 28, 2013 | [YouTube](https://youtu.be/jDELybyZ4oU) |
+| 22 | Taylor Swift | KHS, Alex Goot, Sam Tsui, Chrissy (ATC), King The Kid | Jun 8, 2013 | [YouTube](https://youtu.be/Wkecou9v_jk) |
 
 ### 2014
 
@@ -283,7 +292,8 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-|  |  |  |  |  |
+| Counting Stars | OneRepublic | Alex Goot, Kurt Schneider, Chrissy (ATC) | Jan 25, 2014 | [YouTube](https://youtu.be/cSLAO7zxS2M) |
+| Shake It Off | Taylor Swift | KHS, ATC | Nov 2, 2014 | [YouTube](https://youtu.be/T7HiMv5jygk) |
 
 ### 2015
 
@@ -292,13 +302,15 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | Fight Song | Rachel Platten | Feb 19, 2015 | [YouTube](https://youtu.be/xo1VInw-SKc) |
+| I Really Like You | Carly Rae Jepsen | Mar 7, 2015 (YouTube) | [YouTube](https://youtu.be/qV5lzRHrGeg) |
 | Waiting For Love | Avicii | May 22, 2015 | [YouTube](https://youtu.be/cHHLHGNpCSA) |
+| Run Away With Me | Carly Rae Jepsen | Jul 17, 2015 (YouTube) | [YouTube](https://youtu.be/TeccAtqd5K8) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-|  |  |  |  |  |
+| I Really Like You | Carly Rae Jepsen | KHS, Max Schneider, ATC | Jun 14, 2015 | [YouTube](https://youtu.be/Z_yFB8wJSWA) |
 
 ### 2016
 
@@ -312,6 +324,7 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| Closer | The Chainsmokers ft. Halsey | Walk off the Earth | Aug 31, 2016 | [YouTube](https://youtu.be/H6wj2weYizI) |
 | Brave (The RED Tour) | Sara Bareilles | Taylor Swift & Sara Bareilles | 25th Dec, 2016 (Upload Date) | [YouTube](https://youtu.be/eZgc8-ry3rc) |
 
 ### 2017
@@ -320,13 +333,18 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
+| Shape of You | Ed Sheeran | Jan 6, 2017 | [YouTube](https://youtu.be/JGwWNGJdvx8) |
 | Coffee | Beabadoobee | 2017 (Spotify); Mar 26, 2020 (YouTube) | [YouTube](https://youtu.be/C6CeA6vRtW4) |
+| Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
+| Perfect | Ed Sheeran | Sep 26, 2017 | [YouTube (OMV)](https://youtu.be/2Vv-BfVoq4g) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-|  |  |  |  |  |
+| Closer | The Chainsmokers ft. Halsey | Alex Goot & ATC | Jan 6, 2017 | [YouTube](https://youtu.be/A-lebYNcgBk) |
+| Mashup | Various Artists | Conor Maynard vs. Madison Beer | Sep 25, 2017 | [YouTube](https://youtu.be/AoQMHzkj2x0) |
+| Mashup (x20) | Taylor Swift vs. Ed Sheeran | KHS ft. Alyson Stoner & Sam Tsui | Sep 27, 2017 | [YouTube](https://youtu.be/un7Jl8-Q644) |
 
 ### 2018
 
@@ -349,26 +367,29 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
-| I can't get enough | benny blanco, Selena Gomez, J Balvin, Tainy | Feb 28, 2019 | [YouTube](https://youtu.be/Tztc73r8348) |
-| Higher Love | Whitney Houston & Kygo | Jun 28, 2020 | [YouTube](https://youtu.be/JR49dyo-y0E) |
 | 100 Bad Days | AJR | 2019 | [YouTube](https://youtu.be/2c4dB52ehAE) |
-| Little Rover | The Stupendium | Feb 23, 2019 | [YouTube](https://youtu.be/SumgbxvEV04) |
-| Memories | Maroon 5 | Sep 20, 2019 | [YouTube](https://youtu.be/SlPhMPnQ58k) |
+| If The World Was Ending | JP Saxe ft. Julia Michaels | 2019 | [YouTube (OMV)](https://youtu.be/1jO2wSpAoxA) |
+| Put It All On Me | Ed Sheeran feat. Ella Mai | 2019 | [YouTube](https://youtu.be/ryJgDL9jzKk) |
 | Someone You Loved | Lewis Capaldi | 2019 | [Spotify](https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf) |
-| Dance Monkey | Tones And I | May 10, 2019 | [YouTube](https://youtu.be/q0hyYWKXF0Q) |
+| Little Rover | The Stupendium | Feb 23, 2019 | [YouTube](https://youtu.be/SumgbxvEV04) |
+| I can't get enough | benny blanco, Selena Gomez, J Balvin, Tainy | Feb 28, 2019 | [YouTube](https://youtu.be/Tztc73r8348) |
+| Dance Monkey | Tones And I | May 10, 2019 | [YouTube (OMV)](https://youtu.be/q0hyYWKXF0Q) |
+| Higher Love | Whitney Houston & Kygo | Jun 28, 2020 | [YouTube (OMV)](https://youtu.be/JR49dyo-y0E) |
+| Memories | Maroon 5 | Sep 20, 2019 | [YouTube](https://youtu.be/SlPhMPnQ58k) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-| Higher Love (Live Lounge Cover) | Whitney Houston & Kygo | Mark Ronson ft. YEBBA | Sep 19, 2019 | [YouTube](https://youtu.be/BgLJzvjjk4I) |
 | Strangers (Glastonbury) | Sigrid | ~ | 2019 | [YouTube](https://youtu.be/oEC6zOhHydI) |
 | Party In The USA / Old Town Road / Panini | Miley Cyrus, Billy Ray Cyrus & Lil Nas X | ~ | 2019 | [YouTube](https://youtu.be/4GbZGloCM8M) |
+| Discord (Remix/Cover) | Eurobeat Brony | CG5 ft. DAGames & RichaddEB | Feb 1, 2019 | [YouTube](https://youtu.be/WcOXmr4yxWE) |
+| It's Been So Long (FNAF Remix/Cover) | The Living Tombstone | CG5 | Apr 24, 2020 | [YouTube](https://youtu.be/3HrBcQwJjhg) |
 | We Can't Stop | Miley Cyrus | Miley Cyrus ft. Charlie XCX | May 26, 2019 | [YouTube](https://youtu.be/u6pTRxl7h8g) |
 | Wrecking Ball | Miley Cyrus | ~ | Jun 30, 2019 | [YouTube](https://youtu.be/aVofPIGwEnA) |
-| It's Been So Long (FNAF Remix/Cover) | The Living Tombstone | CG5 | Apr 24, 2020 | [YouTube](https://youtu.be/3HrBcQwJjhg) |
-| Discord (Remix/Cover) | Eurobeat Brony | CG5 ft. DAGames & RichaddEB | Feb 1, 2019 | [YouTube](https://youtu.be/WcOXmr4yxWE) |
 | Fallen Kingdom | CaptainSparklez & TryHardNinja | CG5 | Aug 21, 2019 | [YouTube](https://youtu.be/gpd1zDtvd1U) |
+| Higher Love (Live Lounge Cover) | Whitney Houston & Kygo | Mark Ronson ft. YEBBA | Sep 19, 2019 | [YouTube](https://youtu.be/BgLJzvjjk4I) |
+| I Don't Care | Ed Sheeran ft. Justin Bieber | Walk off the Earth | Sep 30, 2019 | [YouTube](https://youtu.be/RmZDZ4zvCXs) |
 
 ### 2020
 
@@ -376,17 +397,29 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
-| Death Bed (Coffee for Your Head) | Powfu, Beabadoobee | 8th Feb, 2020 | [YouTube](https://youtu.be/jJPMnTXl63E) |
 | Bang! | AJR | 2020 | [YouTube](https://youtu.be/4THFRpw68oQ) |
+| Death Bed (Coffee for Your Head) | Powfu, Beabadoobee | 8th Feb, 2020 | [YouTube](https://youtu.be/jJPMnTXl63E) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| Don't Start Now | Dua Lipa | Walk off the Earth | Apr 10, 2020 | [YouTube](https://youtu.be/f5PX7E8I4iI) |
+| If The World Was Ending | JP Saxe, Julia Michaels | ~ | Apr 15, 2020 | [YouTube](https://youtu.be/uhnyrGmyv9o) |
+| If The World Was Ending | JP Saxe, Julia Michaels | ~ & Friends | Apr 30, 2020 | [YouTube](https://youtu.be/uZb7we7O8hk) |
 | Radio 1 Dance Weekend Mashup | Becky Hill ft. Various Artists | Becky Hill | Aug 1, 2020 | [YouTube](https://youtu.be/fvBhgaWHCsw) |
 | Blinding Lights (2020 VMAs) | The Weeknd | ~ | Aug 31, 2020 | [YouTube](https://youtu.be/zFzwgFO2bsg) |
 
 ## Shows (/shows/:year/:??/:title)
+
+- Amazon Prime Video
+  - The Boys
+- Netflix
+  - Stranger Things
+- YouTube
+- Disney+
+  - Agent Carter
+  - Agents of Shield
 
 ## People (/people/:year/:name)
 
@@ -394,25 +427,4 @@
 2. Date of Birth (DoB) / Date of Creation (DoC)
 3. Main Contribution?
 
-### ~
-
-- Adele
-- Arctic Monkeys (Group)
-- Avicii
-- Bastile (Group)
-- The Beatles (Group)
-- Bruno Mars
-- The Chainsmokers (Group)
-- Coldplay (Group)
-- Ed Sheeran
-- Ella Henderson
-- Green Day (Group)
-- Imagine Dragons (Group)
-- The Killers (Group)
-- Labrinth
-- Madonna
-- Muse (Group)
-- OneRepublic (Group)
-- Rihanna
-- Snow Patrol (Group)
-- Walk off the Earth (Group)
+TBA
