@@ -197,7 +197,7 @@
 | ----- | --------- | ------------ | -------- | ------------ |
 | Moves Like Jagger (as Screw the Nether) | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
 | One More Night | Maroon 5 | Alex Goot & Friends | Sep 29, 2012 | [YouTube](https://youtu.be/AZHmNcb8Krc) |
-| POP/STARS (Opening Ceremony) | K/DA | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
+| POP/STARS (Opening Ceremony) | K/DA | ~ | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
 | Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
 | Discord | Eurobeat Brony | The Living Tombstone ft. Eurobeat Brony |  | [YouTube](https://youtu.be/xPfMb50dsOk) |
 | Just give me a reason | Pink & Nate Russ | Megan Nicole, Jason Chen |  |  |
