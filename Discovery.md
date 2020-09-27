@@ -216,6 +216,7 @@
 | Hurricane | Bridget Mendler | Feb 12, 2013 | [YouTube (OMV)](https://youtu.be/t-njAuS7eTQ) |
 | Somebody To You | The Vamps ft. Demi Lovato |  | [YouTube (OMV)](https://youtu.be/0go2nfVXFgA) |
 | Give Your Heart a Break | Demi Lovato | 2012 | [YouTube (OMV)](https://youtu.be/1zfzka5VwRc) |
+| Up | Olly Murs ft. Demi Lovato | Dec 11, 2014 (YouTube) | [YouTube (OMV)](https://youtu.be/29GWMT0GB6s) |
 
 #### Covers / Live / Mashups
 
