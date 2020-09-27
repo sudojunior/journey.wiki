@@ -114,7 +114,8 @@
 | Wonder | Emeil Sande |
 | Twilight | Cover Drive |
 | Lean On | Major Lazer, MO, DJ Snake |
-| Want You Back | Cher Lloyd | | [YouTube](https://youtu.be/LPgvNlrBfb0) |
+| Want You Back (UK) | Cher Lloyd ft. Astro | Feb 17, 2012 | [YouTube](https://youtu.be/inwAc-ZBpx0) |
+| Want You Back (US) | Cher Lloyd | May 22, 2012 | [YouTube](https://youtu.be/LPgvNlrBfb0) |
 | Come On Eileen | Dexy's Midnight Runners | 1982 | [YouTube](https://youtu.be/GbpnAGajyMc) |
 | Girls Just Want To Have Fun | Cyndi Lauper | 1983 | [Spotify](https://open.spotify.com/track/4y1LsJpmMti1PfRQV9AWWe) |
 | Material Girl | Madonna | 1984 | [Spotify](https://open.spotify.com/track/22sLuJYcvZOSoLLRYev1s5) |
@@ -207,7 +208,14 @@
 | Burn | Ellie Goulding |
 | Everything Has Changed | Taylor Swift ft. Ed Sheeran |
 | Before You Go | Lewis Capaldi | Nov 19, 2019 | [YouTube](https://youtu.be/Jtauh8GcxBY) |
-| Closer | The Chainsmokers ft. Halsey | Jul 29, 2016 | [YouTube]() |
+| Closer | The Chainsmokers ft. Halsey | Jul 29, 2016 | [YouTube](https://youtu.be/0zGcUoRlhmw) |
+| 22 | Taylor Swift | Mar 12, 2012 | [YouTube (OMV)](https://youtu.be/AgFeZr5ptV8) |
+| We Are Never Getting Back Together | Taylor Swift | Aug 13, 2012 | [YouTube (OMV)](https://youtu.be/WA4iX5D9Z64) |
+| Wings | Little Mix | Jul 25 / Aug 26, 2012 | [YouTube (OMV)](https://youtu.be/cOQDsmEqVt8) |
+| Ready or Not | Bridget Mendler | Aug 7, 2012 | [YouTube (OMV)](https://youtu.be/dPKG1-3LXBs) |
+| Hurricane | Bridget Mendler | Feb 12, 2013 | [YouTube (OMV)](https://youtu.be/t-njAuS7eTQ) |
+| Somebody To You | The Vamps ft. Demi Lovato |  | [YouTube (OMV)](https://youtu.be/0go2nfVXFgA) |
+| Give Your Heart a Break | Demi Lovato | 2012 | [YouTube (OMV)](https://youtu.be/1zfzka5VwRc) |
 
 #### Covers / Live / Mashups
 
@@ -303,6 +311,7 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| 22 | Taylor Swift | The Vamps | Mar 14, 2013 | [YouTube](https://youtu.be/_CiyDlUle-8) |
 | Just Give Me A Reason | Pink & Nate Russ | Megan Nicole, Jason Chen | Apr 11, 2013 | [YouTube](https://youtu.be/AG7ihOkT2YQ) |
 | Heart Attack | Demi Lovato | KHS, Sam Tsui, ATC | Apr 28, 2013 | [YouTube](https://youtu.be/jDELybyZ4oU) |
 | Mirrors | Justin Timberlake | Boyce Avenue ft. Fifth Harmony | May 12, 2013 | [YouTube](https://youtu.be/fvEZUbzqqyM) |
