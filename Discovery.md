@@ -363,6 +363,7 @@
 | Better Place | Rachel Platten | May 9, 2016 | [YouTube (OMV)](https://youtu.be/pvI9PuGorwI) |
 | Closer | The Chainsmokers ft. Halsey | Jul 29, 2016 | [YouTube (OMV)](https://youtu.be/0zGcUoRlhmw) |
 | How Far I'll Go | Alessia Cara (via Disney Music) | Nov 3, 2016 | [YouTube (OMV)](https://youtu.be/ZNra8eK0K6k) |
+| Alone | Alan Walker | Dec 2, 2016 | [YouTube](https://youtu.be/1-xGerv5FOk) |
 
 #### Covers / Live / Mashups
 
