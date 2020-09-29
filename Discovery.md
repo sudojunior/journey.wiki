@@ -343,6 +343,7 @@
 | ----- | --------- | -------- | ------------ |
 | Fight Song | Rachel Platten | Feb 19, 2015 | [YouTube](https://youtu.be/xo1VInw-SKc) |
 | Escape | Megan Nicole | Mar 23, 2015 | [YouTube](https://youtu.be/hpsbUpZ621o) |
+| Somewhere to Run | Krewella | Mar 23, 2015 | [YouTube (OMV)](https://youtu.be/btkZoP9f8lc) |
 | I Really Like You | Carly Rae Jepsen | Mar 7, 2015 (YouTube) | [YouTube](https://youtu.be/qV5lzRHrGeg) |
 | Waiting For Love | Avicii | May 22, 2015 | [YouTube](https://youtu.be/cHHLHGNpCSA) |
 | Run Away With Me | Carly Rae Jepsen | Jul 17, 2015 (YouTube) | [YouTube](https://youtu.be/TeccAtqd5K8) |
