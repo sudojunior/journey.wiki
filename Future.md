@@ -12,6 +12,13 @@
 
 module Jekyll
   class CaptionsTagBlock < Liquid::Block
+    def initialize(tag_name, text, tokens)
+      super
+    end
+
+    def render(context)
+      ""
+    end
   end
 end
 
