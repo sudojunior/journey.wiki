@@ -1,3 +1,12 @@
+- Multi language support
+- 'Universe / Franchise' record linking for `shows`, `films`, `books`, etc.
+- Fallback attempt to find record links
+  1. Focus on using document parameters (author, title, year)
+  2. Fallback to using URL destructuring (:year, :category, :author, :title)
+- Networked record time travel
+  - Event (/events) recurrence
+  - Film (/films), Book (/books), Show (/shows), Video Games (/games) franchise tracking
+
 ### Subtitles / Captions to video and/or audio content
 
 [Ref to tag blocks on jekyllrb docs](https://jekyllrb.com/docs/plugins/tags/#tag-blocks)
@@ -24,3 +33,13 @@ end
 
 Liquid::Template.register_tag("captions", Jekyll::CaptionsTagBlock)
 ```
+
+### transcript explanation
+
+- `-` = means new 'spoken' line
+  This is entirely upto the commiter for how they like to do it, if we had a set standard we'd state it in the contribution guidelines. For now keep it to a reasonable length, but don't over do it (i.e. have one line for each word or one paragraph per line).
+
+  [../2018/music/AvrilLavigne/HeadAboveWater.md] is a good example to start with (at the time of writing this, it was the only one to have a partial transcript)
+  
+- `{m:ss-m:ss}` - means the time in which it happened (from and to)
+  The general consensus is to keep the timestamp as short as possible while allowing the *yet to be* parser determine where and when the line should appear. However, if a transcript goes into hours, then some adaptations may be required.
