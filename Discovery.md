@@ -6,6 +6,20 @@
 
 *Separate to the `/people` category to list a specific set of content*
 
+### Videos (YouTube)
+
+| Title | Series? | Released | Channel |
+| ----- | ------ | -------- | ------- |
+| ['Sam Jackson' Answers the Web's Most Searched Questions](https://youtu.be/kSVQtlQtxCs) | Wired Autocomplete Interview | Mar 7, 2017 | WIRED ft. Samuel L. Jackson |
+| ['Ryan & Jake' Answer the Web's Most Searched Questions](https://youtu.be/z2VZ_OGz0RU) | Wired Autocomplete Interview | Mar 22, 2017 | WIRED ft. Ryan Reynolds & Jake Gyllenhaal |
+| ['Dr. Ken' Answers Medical Questions from Twitter](https://youtu.be/9oFQzvPUzeU) | ~~Tech~~ Doc Support | Mar 23, 2017 | WIRED ft. Dr. Ken Jeong |
+| ['Dr. Ken' Answers More Medical Questions from Twitter](https://youtu.be/3obig1XeOlw) | ~~Tech~~ Doc Support | Feb 18, 2019 | WIRED ft. Dr. Ken Jeong |
+| [Markiplier Answers the Web's Most Searched Questions](https://youtu.be/3c03hBfakms) | Wired Autocomplete Interview | Mar 21, 2019 | WIRED ft. Markiplier |
+| [Avengers: Endgame Cast ... on Marvel](https://youtu.be/IEr_yj-8MmM) | 50 most Googled questions | Apr 25, 2019 | WIRED ft. Endgame Cast |
+| [Markiplier Explores His Impact on the Impact](https://youtu.be/fKUZQzfNYsQ) | Data of Me | Dec 18, 2019 | WIRED ft. Markiplier |
+| [What Are They DOING To That Poor Dog?](https://youtu.be/wsFdrDdTzZo) | Jacksepticeye's Funniest Home Videos | Jan 7, 2020 | jacksepticeye |
+
+
 ## Events (/events/:year/:venue)
 
 ### 2019
@@ -393,7 +407,9 @@
 | ----- | --------- | ------------ | -------- | ------------ |
 | Closer | The Chainsmokers ft. Halsey | Alex Goot & ATC | Jan 6, 2017 | [YouTube](https://youtu.be/A-lebYNcgBk) |
 | Mashup | Various Artists | Conor Maynard vs. Madison Beer | Sep 25, 2017 | [YouTube](https://youtu.be/AoQMHzkj2x0) |
+| Believer | Imagine Dragons | The Floppotron by Paweł Zadrożniak | Sep 9, 2017 | [YouTube](https://youtu.be/rvtf9ukSh7k) |
 | Mashup (x20) | Taylor Swift vs. Ed Sheeran | KHS ft. Alyson Stoner & Sam Tsui | Sep 27, 2017 | [YouTube](https://youtu.be/un7Jl8-Q644) |
+| Sweet Dreams | Eurythmics | The Floppotron by Paweł Zadrożniak | Oct 14, 2017 | [YouTube](https://youtu.be/oGfkPCZYfFw) |
 
 ### 2018
 
