@@ -67,3 +67,29 @@ Liquid::Template.register_tag("captions", Jekyll::CaptionsTagBlock)
   {% endfor %}
 </div>
 ```
+
+```ruby
+set_key = ->(target, path, value) {
+  route = path.split "."
+  scope = target
+  route.each_with_index do |key, index|
+    begin
+      if index > route.len then return end
+      scope = scope[key]
+    rescue => exception
+      return
+    end
+  end
+  scope[route.last] = value
+}
+
+fetch_data = ->(path) {
+  uri = URI(["https://api.github.com/repos", repo, path].reject! { |item| item.nil? }.join "/")
+  res = JSON.parse(Net::HTTP.get(uri))
+  set_key.call(site.config, "github#{if path then ".#{path}" else "" end}", res)
+}
+
+for path in [nil, "commits", "contributors"] do
+  fetch_data.call path
+end
+```
