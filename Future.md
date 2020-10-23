@@ -43,3 +43,27 @@ Liquid::Template.register_tag("captions", Jekyll::CaptionsTagBlock)
   
 - `{m:ss-m:ss}` - means the time in which it happened (from and to)
   The general consensus is to keep the timestamp as short as possible while allowing the *yet to be* parser determine where and when the line should appear. However, if a transcript goes into hours, then some adaptations may be required.
+
+### Misc
+
+```html
+<div class="float-left">
+  {% assign count = 0 %}
+  {% for commit in site.github.commits limit: 20 %}
+    {% if count > site.commit_limit or commit.commit.message contains "Merge #" or commit.author.type == "Bot" %}{% continue %}{% endif %}
+    <div class="TimelineItem">
+      <div class="TimelineItem-avatar">
+        <img src="{{ commit.author.avatar_url }}" alt="{{ commit.author.login }}" class="avatar avatar-5">
+      </div>
+      <div class="TimelineItem-badge">
+        {% octicon git-commit %}
+      </div>
+      <div class="Timeline-body">
+        {{ commit.commit.message | split: "\n" | first | split: "*" | first }}
+      </div>
+    </div>
+    {% assign count = count | plus: 1 %}
+    {{ count }}
+  {% endfor %}
+</div>
+```
