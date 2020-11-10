@@ -234,6 +234,7 @@
 | Grace Kelly | MIKA | 2009 | [YouTube (OMV)](https://youtu.be/0CGVgAYJyjk) |
 | Happy Ending | MIKA | 2012 | [YouTube (OMV)](https://youtu.be/vzoYgasvKdo) |
 | Big Girl (You Are Beautiful) | MIKA | 2009 | [YouTube (OMV)](https://youtu.be/yDSK91mUNLU) |
+| Don't Stop | Fleetwood Mack |
 
 #### Covers / Live / Mashups
 
