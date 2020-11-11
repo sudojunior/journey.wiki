@@ -235,6 +235,7 @@
 | Happy Ending | MIKA | 2012 | [YouTube (OMV)](https://youtu.be/vzoYgasvKdo) |
 | Big Girl (You Are Beautiful) | MIKA | 2009 | [YouTube (OMV)](https://youtu.be/yDSK91mUNLU) |
 | Don't Stop | Fleetwood Mack |
+| Saihate Aini (JP) | RADWIMPS | | [YouTube (MV / Live)](https://youtu.be/5jKwQDiwPLY) |
 
 #### Covers / Live / Mashups
 
@@ -407,6 +408,7 @@
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
 | Closer | The Chainsmokers ft. Halsey | Alex Goot & ATC | Jan 6, 2017 | [YouTube](https://youtu.be/A-lebYNcgBk) |
+| Saihate Aini (JP) | RADWIMPS | kobasolo ft. Harucha | May 25, 2017 | [YouTube](https://youtu.be/c1xVsgekJr0) |
 | Mashup | Various Artists | Conor Maynard vs. Madison Beer | Sep 25, 2017 | [YouTube](https://youtu.be/AoQMHzkj2x0) |
 | Believer | Imagine Dragons | The Floppotron by Paweł Zadrożniak | Sep 9, 2017 | [YouTube](https://youtu.be/rvtf9ukSh7k) |
 | Mashup (x20) | Taylor Swift vs. Ed Sheeran | KHS ft. Alyson Stoner & Sam Tsui | Sep 27, 2017 | [YouTube](https://youtu.be/un7Jl8-Q644) |
@@ -425,7 +427,7 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-|  |  |  |  |  |
+| Freedom! '90 / Cups | George Michael / Pitch Perfect Cast | Pitch Perfect Cast & The Voice | Aug 23, 2018 | [YouTube](https://youtu.be/Mjlsmets--0) |
 
 ### 2019
 
@@ -474,6 +476,7 @@
 | If The World Was Ending | JP Saxe, Julia Michaels | ~ | Apr 15, 2020 | [YouTube](https://youtu.be/uhnyrGmyv9o) |
 | If The World Was Ending | JP Saxe, Julia Michaels | ~ & Friends | Apr 30, 2020 | [YouTube](https://youtu.be/uZb7we7O8hk) |
 | Radio 1 Dance Weekend Mashup | Becky Hill ft. Various Artists | Becky Hill | Aug 1, 2020 | [YouTube](https://youtu.be/fvBhgaWHCsw) |
+| Love On Top | Beyoncé | Pitch Perfect Cast | Aug 17, 2020 | [YouTube](https://youtu.be/sE59kPlblPI) |
 | Blinding Lights (2020 VMAs) | The Weeknd | ~ | Aug 31, 2020 | [YouTube](https://youtu.be/zFzwgFO2bsg) |
 
 ## Shows (/shows/:year/:??/:title)
