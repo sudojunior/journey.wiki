@@ -236,6 +236,7 @@
 | Big Girl (You Are Beautiful) | MIKA | 2009 | [YouTube (OMV)](https://youtu.be/yDSK91mUNLU) |
 | Don't Stop | Fleetwood Mack |
 | Saihate Aini (JP) | RADWIMPS | | [YouTube (MV / Live)](https://youtu.be/5jKwQDiwPLY) |
+| Lighter | Nathan Dawe ft. KSI | | |
 
 #### Covers / Live / Mashups
 
