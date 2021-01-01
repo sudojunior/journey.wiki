@@ -237,6 +237,7 @@
 | Don't Stop | Fleetwood Mack |
 | Saihate Aini (JP) | RADWIMPS | | [YouTube (MV / Live)](https://youtu.be/5jKwQDiwPLY) |
 | Lighter | Nathan Dawe ft. KSI | | |
+| Alone Again | Alyssa Reid |
 
 #### Covers / Live / Mashups
 
