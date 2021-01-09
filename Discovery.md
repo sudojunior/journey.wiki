@@ -239,6 +239,7 @@
 | Lighter | Nathan Dawe ft. KSI | | |
 | Alone Again | Alyssa Reid | |
 | How You Remind Me | Nickleback | | |
+| Eastside | benny blanco with Halsey & Khalid | | |
 
 #### Covers / Live / Mashups
 
