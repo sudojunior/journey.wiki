@@ -241,6 +241,7 @@
 | How You Remind Me | Nickleback | | |
 | Eastside | benny blanco with Halsey & Khalid | | |
 | In the Name of Love | Martin Garrix & Bebe Rexha | | |
+| Rain On Me | Lady Gaga with Ariana Grande | | |
 
 #### Covers / Live / Mashups
 
