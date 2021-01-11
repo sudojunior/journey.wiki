@@ -240,6 +240,7 @@
 | Alone Again | Alyssa Reid | |
 | How You Remind Me | Nickleback | | |
 | Eastside | benny blanco with Halsey & Khalid | | |
+| In the Name of Love | Martin Garrix & Bebe Rexha | | |
 
 #### Covers / Live / Mashups
 
