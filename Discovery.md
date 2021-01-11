@@ -472,6 +472,7 @@
 | ----- | --------- | -------- | ------------ |
 | Bang! | AJR | 2020 | [YouTube](https://youtu.be/4THFRpw68oQ) |
 | Death Bed (Coffee for Your Head) | Powfu, Beabadoobee | 8th Feb, 2020 | [YouTube](https://youtu.be/jJPMnTXl63E) |
+| Your New Boyfriend | Wilbur Soot | ??? ??, 2020 | [YouTube](https://www.youtu.be/Xa0Swz3X1cQ) |
 
 #### Covers / Live / Mashups
 
