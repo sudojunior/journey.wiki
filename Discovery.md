@@ -243,6 +243,7 @@
 | In the Name of Love | Martin Garrix & Bebe Rexha | | |
 | Rain On Me | Lady Gaga with Ariana Grande | | |
 | Outside | Calvin Harris ft. Ellie Goulding | | |
+| Losing My Religion | R.E.M. | | |
 
 #### Covers / Live / Mashups
 
