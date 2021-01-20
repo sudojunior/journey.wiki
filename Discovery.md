@@ -244,6 +244,7 @@
 | Rain On Me | Lady Gaga with Ariana Grande | | |
 | Outside | Calvin Harris ft. Ellie Goulding | | |
 | Losing My Religion | R.E.M. | | |
+| Up | Olly Murs feat. Demi Lovato | | |
 
 #### Covers / Live / Mashups
 
