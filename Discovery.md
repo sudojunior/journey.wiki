@@ -264,6 +264,7 @@
 | POP/STARS (Opening Ceremony) | K/DA | ~ | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
 | Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
 | Beat It | Michael Jackson | Fall Out Boy | | |
+| Die Young | Ke$ha | | |
 
 ### 1997
 
