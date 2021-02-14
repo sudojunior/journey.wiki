@@ -226,7 +226,7 @@ credits:
 - {$-10:53} Ruby: I wonder who we're gonna meet!
 - {$-10:55} ~: I just hope they're better than Vomit Boy.
 - {$-10:58} ~: Oh, Yang, gross! You have puke on your shoe!
-- {$-11:01} ~: Yang: Gross, gross, gross, gross, gross, gross, gross, gross!
+- {$-11:01} Yang: Gross, gross, gross, gross, gross, gross, gross, gross!
 - {11:00-11:03} Ruby: Get-Get away! Get away from me! Get away from me! Get away from me! Get away from me!
 - {11:14-11:17} 🎵: They see you as small and helpless,
 - {$-11:19} 🎵: They see you as just a child.
