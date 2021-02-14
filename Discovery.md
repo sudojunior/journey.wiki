@@ -412,6 +412,7 @@
 | Coffee | Beabadoobee | 2017 (Spotify); Mar 26, 2020 (YouTube) | [YouTube (OMV)](https://youtu.be/C6CeA6vRtW4) |
 | Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
 | Perfect | Ed Sheeran | Sep 26, 2017 | [YouTube (OMV)](https://youtu.be/2Vv-BfVoq4g) |
+| Good Life | Kehlani & G-Easy | Mar 17, 2017 | [YouTube (OMV)](https://youtu.be/FG9M0aEpJGE) |
 
 #### Covers / Live / Mashups
 
@@ -477,6 +478,7 @@
 | ----- | --------- | -------- | ------------ |
 | Bang! | AJR | 2020 | [YouTube](https://youtu.be/4THFRpw68oQ) |
 | Death Bed (Coffee for Your Head) | Powfu, Beabadoobee | 8th Feb, 2020 | [YouTube](https://youtu.be/jJPMnTXl63E) |
+| Ava Max | Kings & Queens | Mar 27, 2020 | [YouTube (OMV)](https://youtu.be/jH1RNk8954Q) |
 | Your New Boyfriend | Wilbur Soot | ??? ??, 2020 | [YouTube](https://www.youtu.be/Xa0Swz3X1cQ) |
 
 #### Covers / Live / Mashups
@@ -500,6 +502,7 @@
 - Disney+
   - Agent Carter
   - Agents of Shield
+  - WandaVision
 
 ## People (/people/:year/:name)
 
