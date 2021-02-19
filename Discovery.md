@@ -246,6 +246,7 @@
 | Losing My Religion | R.E.M. | | |
 | Up | Olly Murs feat. Demi Lovato | | |
 | Die Young | Ke$ha | | |
+| Lonely Is The Night | Billy Squier | | |
 
 #### Covers / Live / Mashups
 
