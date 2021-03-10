@@ -248,6 +248,7 @@
 | Die Young | Ke$ha | | |
 | Lonely Is The Night | Billy Squier | | |
 | New Sensation | INXS | | |
+| 2002 | Anne-Marie | | |
 
 #### Covers / Live / Mashups
 
