@@ -249,6 +249,7 @@
 | Lonely Is The Night | Billy Squier | | |
 | New Sensation | INXS | | |
 | 2002 | Anne-Marie | | |
+| Infinity | Guru Josh | Dec 18th, 1989 (wikipedia) | [YouTube](https://youtu.be/z2CIiES_xxk) |
 
 #### Covers / Live / Mashups
 
