@@ -250,6 +250,7 @@
 | New Sensation | INXS | | |
 | 2002 | Anne-Marie | | |
 | Infinity | Guru Josh | Dec 18th, 1989 (wikipedia) | [YouTube](https://youtu.be/z2CIiES_xxk) |
+| How to deal with hate | Madilyn | Jan 23rd, 2021 | [YouTube](https://youtu.be/rW5zJgsZZuk) |
 
 #### Covers / Live / Mashups
 
