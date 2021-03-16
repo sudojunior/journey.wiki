@@ -497,6 +497,7 @@
 | Radio 1 Dance Weekend Mashup | Becky Hill ft. Various Artists | Becky Hill | Aug 1, 2020 | [YouTube](https://youtu.be/fvBhgaWHCsw) |
 | Love On Top | Beyoncé | Pitch Perfect Cast | Aug 17, 2020 | [YouTube](https://youtu.be/sE59kPlblPI) |
 | Blinding Lights (2020 VMAs) | The Weeknd | ~ | Aug 31, 2020 | [YouTube](https://youtu.be/zFzwgFO2bsg) |
+| Toss A Coin To Your Witcher | Joey Batey | First to Eleven | Mar 12, 2020 | [YouTube](https://youtu.be/62pWRQ8fKPE) |
 
 ## Shows (/shows/:year/:??/:title)
 
