@@ -253,6 +253,7 @@
 | How to deal with hate | Madilyn | Jan 23rd, 2021 | [YouTube](https://youtu.be/rW5zJgsZZuk) |
 | Say You Do | Sigala ft. Imani Williams, DJ Fresh | Feb 5, 2016 | [YouTube (OMV)](https://youtu.be/F2QZKV3oRaU) |
 | Talk | Against The Current | Jun 5, 2015 | [YouTube](https://youtu.be/AqQbZcKQCnE) |
+| Stay High | Tove Lo | | |
 
 #### Covers / Live / Mashups
 
@@ -272,6 +273,7 @@
 | POP/STARS (Opening Ceremony) | K/DA | ~ | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
 | Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
 | Beat It | Michael Jackson | Fall Out Boy | | |
+| Stay High | Tove Lo | Against The Current, Kurt Hugo Schneider | Oct 14, 2014 | [YouTube](https://youtu.be/ARO82lUakMw) |
 
 ### 1997
 
