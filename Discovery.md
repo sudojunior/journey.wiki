@@ -251,6 +251,7 @@
 | 2002 | Anne-Marie | | |
 | Infinity | Guru Josh | Dec 18th, 1989 (wikipedia) | [YouTube](https://youtu.be/z2CIiES_xxk) |
 | How to deal with hate | Madilyn | Jan 23rd, 2021 | [YouTube](https://youtu.be/rW5zJgsZZuk) |
+| Say You Do | Sigala ft. Imani Williams, DJ Fresh | Feb 5, 2016 | [YouTube (OMV)](https://youtu.be/F2QZKV3oRaU) |
 
 #### Covers / Live / Mashups
 
