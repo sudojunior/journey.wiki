@@ -111,3 +111,9 @@ Implications that groups can exist inside categories like `instrument:percussion
 It should be noted that if someone does a repeat cover, it can probably be added.
 As an additional clause if it is a repeat of a partial cover, the new cover will be likely to replace it's existing cover reference.
 > As an example, [TheDooo](https://www.youtube.com/channel/UCPKgIhTC3BdkAwMw6s-GEug)'s [partial cover](https://youtu.be/EwQ-ETXSpGA?t=23) (0:23 - 1:05) of [Fly Me To The Moon by Frank Sinatra](https://youtu.be/ZEcqHA7dbwM) on Omegle vs. [various uploads](https://youtu.be/6I6Kse15WRo) of the '[full](https://youtu.be/FiFY2uiDGWg)' [song](https://youtu.be/ZRiQu0dZScg) *despite the fact it has a collaboration (or many)*.
+
+### Intention to deprecate support for the `adv_join` fragment in entry indexing?
+
+As it has come to my attention that it is harder to link records together with embedded dictionaries and lists with multiple conditions. While having the feature of correctly formatting certain strings for any quantity of entities, it is not uniform with the underlying code of the ruby language, nor of the Jekyll environment.
+
+If deprecated, primary intention is to keep it archived and update it as necessary; but to keep it out of the mainstream template index (which would include title formatting and meta tags - specifically referring to how the title is constructed). Universal entry keys are a primary focus to ensure records can link together without having to check specific use cases (i.e. layout, check existence of fields and what type they are).
