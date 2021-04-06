@@ -30,6 +30,9 @@ credits:
     # - character: * # probably wouldn't work if i did it for real, but to illustrate the point that these are all voice actors
     #   voice: true 
     # sort either by order of appearance, alphabetical by character or actor / actress
+    # if ~.appears_as is an array of strings, they should appear in the order the names appear in the transcript
+    #   while this doesn't do anything in terms of flow to process the script itself, it's an ode to order of progression (and keeping to lore... most of the time)
+    #   this can be determined when a character's name is stated in the transcript or on the video stream
     # can also make use of {{ cast_member.played_by | slugify: "latin" }} which would provide a reasonable href if all pages were slugified as Netlify had wanted.
     - character: Lisa Lavender
       played_by: Jen Brown
@@ -37,27 +40,38 @@ credits:
       appears_as: Blonde Girl
       played_by: Barbara Dunkelman
     - character: Roman Torchwick
+      appears_as: Crime Boss
       played_by: Gray G. Haddock
     - character: Ruby Rose
       appears_as: [Girl, Ruby]
       played_by: Lindsay Jones # as Lindsay Tuggey
     - character: Goon
-      played_by: William Lopez
+      appears_as: Henchman
+      played_by: William Lopez # Isaiah Torres
+    # There is another referenced above ^ and credited on IMDB, this is backed up on the RWBY wiki with a reference to the DVD Cast Commentary.
+    # They are being left out as the current parser cannot distinguish between two of the same name.
+    # Additionally, the current parser has no way to understand how two speakers can appear on the same character.
+    #   Something which will need to be addressed for Volume 6 when Ozma is introduced.
     - character: Jaune Arc
       played_by: Miles Luna
     - character: Professor Ozpin
-      appears_as: Man # and as Male Narrator at the start... (referred to as Ozma by Salem)
+      appears_as: [Male Narrator, Man] # referred to as Ozma by Salem
       played_by: Shannon McCormick
-    - characters: [Shopkeep, Cyril Ian]
+    - character: Shopkeep
+      appears_as: Shop Owner
+      played_by: Patrick Rodriguez
+    - character: Cyril Ian # refered to as News reporter in source
       played_by: Patrick Rodriguez
     - character: Salem
-      appears_as: Mysterious Narrator # or as Female Narrator
+      appears_as: Mysterious Narrator # or as Female Narrator - depending on the source
       played_by: Jen Taylor
     - character: Goon
+      appears_as: Henchman
       played_by: Isaiah Torres
     - character: Glynda Goodwich
       appears_as: Huntress
       played_by: Kathleen Zuelch
+    # 🎵 is the only speaker without a direct link to the cast
   crew:
 ```
 
@@ -68,7 +82,16 @@ credits:
 - The use of `~` is under the pre-assumption that a previous speaker can be carried over to the next through use of caching.
 - The use of `$` is under the pre-assumption that the last timestamp *end* is carried over as part of the next line as the *start*.
 - The use of `...` is to indicate that the line continues from what came immediately before it's own reference, _but may not appear in the final version_.
+
+---
+
 - Some lines over lap or intersect with each other so the timestamp matching isn't exactly perfect for this.
+- Music lyrics, which would have referred to the speaker as `🎵`, shouldn't be used as a speaking entity.
+  Which eventually should mean there is no speaker to be referenced to, therefore leaving `loop.speaker` blank or as an empty string.
+- Some lines immediately refer to a speaker rather than waiting for a name to be revealed.
+  This is usually done if their involvement is not pivotal to the plot of the episode or series.
+  > It is mostly in line with what Rooster Teeth has done anyway.
+- Even though Jaune is credited, he never *speaks* in this episode.
 
 ---
 
@@ -80,7 +103,7 @@ credits:
 - {0:28-0:31} ~: An inevitable darkness, creatures of destruction.
 - {0:32-0:37} ~: The creatures of Grimm set their sights on man and all of his creations.
 - {$-0:41} ~: These forces clashed and it seemed the darkness was intent
-- {$-0:45} ~: ... on returning man's brief existance to the void.
+- {$-0:45} ~: ... on returning man's brief existence to the void.
 - {0:46-0:49} ~: However, even the smallest spark of hope
 - {$-0:53} ~: ... is enough to ignite change, and in time, man's passion,
 - {$-0:56} ~: ... resourcefulness, and ingenuity led them to the tools 
@@ -94,65 +117,65 @@ credits:
 - {1:37-1:39} ~: So you may prepare your guardians,
 - {1:40-1:44} ~: ... build your monuments to a so-called free-world,
 - {$-1:51} ~: ... but take heed... there will be no victory in strength.
-- {$-1:55} Ozpin: But perhaps victory is in the simpler things that you've long forgotten.
+- {$-1:55} Male Narrator: But perhaps victory is in the simpler things that you've long forgotten.
 - {$-2:00} ~: Things that require a smaller, more honest soul.
-- {2:13-2:18} Roman: Do you have any idea how hard it is to find a Dust shop open this late?
-- {$-2:20} Shopkeep: P-please! Just take my Lien and leave!
-- {$-2:23} Roman: Shhh, shhh, shhh, shhh, calm down, we're not here for your money.
+- {2:13-2:18} Crime Boss: Do you have any idea how hard it is to find a Dust shop open this late?
+- {$-2:20} Shop Owner: P-please! Just take my Lien and leave!
+- {$-2:23} Crime Boss: Shhh, shhh, shhh, shhh, calm down, we're not here for your money.
 - {2:24-2:26} ~: Grab the dust.
 - {2:33-2:36} Henchman: Crystals. Burn. Uncut.
 - {2:44-2:47} ~: Alright kid, put your hands where I can see 'em.
 - {2:50-2:53} ~: Hey, I said hands in the air! You got a death wish or something!?
-- {$-2:54} Ruby: Huh? 
+- {$-2:54} Girl: Huh? 
 - {2:57-2:58} ~: Yes?
 - {$-3:00} Henchman: I said, put your hands in the air, now!
-- {$-3:02} Ruby: Are you... robbing me?
+- {$-3:02} Girl: Are you... robbing me?
 - {$-3:03} Henchman: Yes!
-- {3:04-3:05} Ruby: Oh.
+- {3:04-3:05} Girl: Oh.
 - {3:05-3:06} Henchman: Hey!
-- {3:05-3:06} Ruby: Hyah!
+- {3:05-3:06} Girl: Hyah!
 - {3:12-3:13} Henchman: Freeze!
-- {3:14-3:16} 🎵: This will be the day we're waiting for.
-- {$-3:19} 🎵: This will be the day we open up the door.
-- {$-3:22} 🎵: I don't wanna hear your absolution.
-- {$-3:25} 🎵: Hope you're ready for a revolution.
-- {$-3:27} 🎵: Welcome to a world of new solutions
-- {$-3:30} 🎵: Welcome to a world of bloody evolution-
-- {3:33-3:35} Roman: Okayyy...
+- {3:14-3:16} 🎵 This will be the day we're waiting for.
+- {$-3:19} 🎵 This will be the day we open up the door.
+- {$-3:22} 🎵 I don't wanna hear your absolution.
+- {$-3:25} 🎵 Hope you're ready for a revolution.
+- {$-3:27} 🎵 Welcome to a world of new solutions
+- {$-3:30} 🎵 Welcome to a world of bloody evolution-
+- {3:33-3:35} Crime Boss: Okayyy...
 - {3:36-3:37} ~: Get her!
 - {3:57-3:59} ~: You were worth every cent. Truly you were.
 - {$-4:03} ~: Well, Red, I think we can all say it's been an eventful evening,
 - {$-4:07} ~: ... and as much as I'd love to stick around...
 - {$-4:10} ~: I'm afraid this is where we part ways.
-- {4:23-4:25} Ruby: You okay if I go after him?
-- {$-4:26} Shopkeep: Uh huh.
-- {4:30-4:31} Ruby: Hey!
-- {4:33-4:34} Roman: Persistant...
+- {4:23-4:25} Girl: You okay if I go after him?
+- {$-4:26} Shop Owner: Uh huh.
+- {4:30-4:31} Girl: Hey!
+- {4:33-4:34} Crime Boss: Persistant...
 - {4:45-4:47} ~: End of the line, Red.
 - {4:55-4:58} ~: Whoa-ho-ho! Huh?
-- {5:02-5:03} Glenda: Hm.
-- {5:14-5:16} Roman: We got a Huntress!
+- {5:02-5:03} Huntress: Hm.
+- {5:14-5:16} Crime Boss: We got a Huntress!
 - {5:27-5:28} ~: The hell?
-- {6:24-6:26} Ruby: You're a Huntress!
+- {6:24-6:26} Girl: You're a Huntress!
 - {6:28-6:30} ~: Can I have your autograph?
-- {$-6:32} Glenda: I hope you realize that your actions tonight
+- {$-6:32} Huntress: I hope you realize that your actions tonight
 - {$-6:34} ~: ... will not be taken lightly, young lady.
 - {$-6:37} ~: You put yourself and others in great danger.
-- {$-6:39} Ruby: They started it.
-- {$-6:41} Glenda: If it were up to me, you'd be sent home...
+- {$-6:39} Girl: They started it.
+- {$-6:41} Huntress: If it were up to me, you'd be sent home...
 - {$-6:44} ~: With a pat on the back...
 - {6:46-6:47} ~: And a slap on the wrist.
-- {$-6:49} Ruby: Eeek!
-- {$-6:52} Glenda: But... there is someone here who would like to meet you.
-- {6:56-6:58} Ozpin: Ruby Rose...
+- {$-6:49} Girl: Eeek!
+- {$-6:52} Huntress: But... there is someone here who would like to meet you.
+- {6:56-6:58} Man: Ruby Rose...
 - {7:00-7:01} ~: You...
 - {7:03-7:04} ~: ... have silver eyes.
 - {7:05-7:06} Ruby: Um...
-- {$-7:10} Ozpin: So! Where did you learn to do this?
+- {$-7:10} Man: So! Where did you learn to do this?
 - {$-7:12} Ruby: S-Signal Academy.
-- {$-7:16} Ozpin: They taught you to use one of the most dangerous weapons ever designed?
+- {$-7:16} Man: They taught you to use one of the most dangerous weapons ever designed?
 - {$-7:18} Ruby: Well, one teacher in particular.
-- {7:19-7:20} Ozpin: I see...
+- {7:19-7:20} Man: I see...
 - {7:28-7:31} ~: It's just that I've only seen one other scythe-wielder
 - {$-7:33} ~: ... of that skill before.
 - {$-7:35} ~: A dusty, old crow.
@@ -161,11 +184,11 @@ credits:
 - {$-7:42} ~: He's a teacher at Signal!
 - {$-7:45} ~: I was complete garbage before he took me under his wing.
 - {$-7:49} ~: Any now I'm all like - Hooowaaah! Witchaaaa!
-- {$-7:51} Ozpin: So I've noticed.
+- {$-7:51} Man: So I've noticed.
 - {$-7:54} ~: And what is an adorable girl such as yourself
 - {$-7:56} ~: ... doing at a school designed to train warriors?
-- {$-8:01} Ruby: Ruby: Well... I want to be a Huntress.
-- {$-8:02} Ozpin: You want to slay monsters?
+- {$-8:01} Ruby: Well... I want to be a Huntress.
+- {$-8:02} Man: You want to slay monsters?
 - {$-8:03} Ruby: Yeah!
 - {8:04-8:06} ~: I only have two more years of training left at Signal!
 - {$-8:08} ~: And then I'm going to apply to Beacon!
@@ -176,31 +199,31 @@ credits:
 - {$-8:18} ~: ... Hey, I might as well make a career out of it!
 - {$-8:21} ~: I mean the police are alright, but Huntsmen and Huntresses
 - {$-8:24} ~: ... are just so much more romantic and exciting and cool and really, gosh, you know!
-- {8:28-8:30} Ozpin: Do you know who I am?
+- {8:28-8:30} Man: Do you know who I am?
 - {$-8:32} Ruby: You're Professor Ozpin.
 - {$-8:34} ~: You're the headmaster at Beacon.
 - {$-8:36} Ozpin: Hello.
 - {$-8:38} Ruby: Nice to meet you.
 - {$-8:40} Ozpin: You want to come to my school?
 - {$-8:42} Ruby: More than anything.
-- {$-8:43} Glenda: Hmmph.
+- {$-8:43} Huntress: Hmmph.
 - {$-8:45} Ozpin: Well, okay.
-- {8:48-8:51} Yang: Oh, I can't believe my baby sister is going to Beacon with me!
+- {8:48-8:51} Blonde Girl: Oh, I can't believe my baby sister is going to Beacon with me!
 - {$-8:53} ~: This is the best day ever!
-- {$-8:54} Ruby: (gasping) Please stop.
-- {$-8:56} Yang: (releasing her sister) But I'm so proud of you!
+- {$-8:54} Ruby: Please stop.
+- {$-8:56} Blonde Girl: But I'm so proud of you!
 - {$-8:58} Ruby: Really Sis, it was nothing.
-- {$-9:01} Yang: What do you mean? It was incredible!
+- {$-9:01} Blonde Girl: What do you mean? It was incredible!
 - {$-9:04} ~: Everyone at Beacon is going to think you're the bee's knees.
 - {$-9:06} Ruby: I don't want to be the "bee's knees", okay?
 - {$-9:08} ~: I don't want to be any kind of knees!
 - {$-9:10} ~: I just want to be a normal girl with normal knees.
-- {9:11-9:13} Yang: What's with you? Aren't you excited?
+- {9:11-9:13} Blonde Girl: What's with you? Aren't you excited?
 - {$-9:14} Ruby: Of course I'm excited...
 - {$-9:15} ~: I just...
 - {$-9:17} ~: I got moved ahead two years.
 - {$-9:19} ~: I don't want people to think I'm special or anything.
-- {9:21-9:22} Yang: But you are special.
+- {9:21-9:22} Blonde Girl: But you are special.
 - {9:23-9:25} Cyril: The robbery was led by nefarious
 - {$-9:28} ~: ... criminal Roman Torchwick, who continues to evade authorities.
 - {$-9:32} ~: If you have any information on his whereabouts, please contact the Vale Police Department.
@@ -209,10 +232,10 @@ credits:
 - {$-9:38} ~: In other news, this Saturday's Faunus Civil Rights protest
 - {$-9:43} ~: ... turned dark when members of the White Fang disrupted the ceremony.
 - {$-9:46} ~: The once peaceful organization has now disrupted...
-- {9:50-9:52} Glynda: Hello, and welcome to Beacon!
-- {$-9:53} Yang: Who's that?
-- {$-9:54} Glynda: My name is Glynda Goodwitch.
-- {$-9:55} Yang: Oh.
+- {9:50-9:52} Huntress: Hello, and welcome to Beacon!
+- {$-9:53} Blonde Girl: Who's that?
+- {$-9:54} Huntress: My name is Glynda Goodwitch.
+- {$-9:55} Blonde Girl: Oh.
 - {$-9:58} Glynda: You are among a privileged few who have received the honor of
 - {$-10:01} ~: ... being selected to attend this prestigious academy!
 - {$-10:04} ~: Our world is experiencing an incredible time of peace,
@@ -224,8 +247,8 @@ credits:
 - {10:21-10:23} Ruby: Oh, wow!
 - {10:28-10:30} ~: Look, you can see Signal from up here!
 - {10:36-10:39} ~: I guess home isn't too far after all!
-- {$-10:41} Yang: Beacon's our home, now.
-- {10:46-10:49} Yang: Well... I guess the view isn't for everyone.
+- {$-10:41} Blonde Girl: Beacon's our home, now.
+- {10:46-10:49} Blonde Girl: Well... I guess the view isn't for everyone.
 - {$-10:51} Ruby: It was a nice moment while it lasted.
 - {$-10:53} Ruby: I wonder who we're gonna meet!
 - {$-10:55} ~: I just hope they're better than Vomit Boy.
