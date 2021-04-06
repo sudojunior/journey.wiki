@@ -103,6 +103,8 @@ Implications that groups can exist inside categories like `instrument:percussion
 > There can also be different categories of drums, which makes this much harder (watching [The8BitDrummer](https://www.youtube.com/channel/UCEHXNknwbsRu73QsakWIdzQ) as I wrote this section). 🥁 ❤️ - [Junior (@sudojunior)](https://github.com/sudojunior)
 
 ```yml
+# width x height unknown how to keep relative, will explore options when experimenting / implementing
+
 # option 1
 drums:
   type: native-content
@@ -117,8 +119,9 @@ drums:
 # other variants
 
 - label: hehe
-  type: native-relative-image # width x height unknown how to keep relative, will explore options when experimenting / implementing
-# type: native-absolute-image
+# type: native-relative-image
+# src: ./assets/custom-image.png # would refer to an image specific for this entry (unsure if that should be done, native-absolute-image -> native-image)
+  type: native-absolute-image
   src: /assets/emotes/memes/hehe.png
 - label: lul # as an example
   type: foreign-image # it is assumed to be an image
