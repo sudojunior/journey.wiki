@@ -58,7 +58,7 @@ b) /:title
   *repeat options*
 ```
 
-### Event (/events/:year)
+### Event
 
 ```
 /:language/events/:year
