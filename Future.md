@@ -99,8 +99,31 @@ end
 *Can be referred to as tags, flags, etc.*
 
 'Category' syntax: `{scope}:{label}` / `{scope}.{label}`
-Implications that groups can exist inside categories like `instrument:percussion:drums` are a possibility with how instrument groups could be indexed.
+Implications that groups can exist inside categories like `instrument:percussion:drums` are a possibility with how instrument groups could be indexed. In retrospect, it may be easier to just pass it through as `drums` - would also help with debugging and the references that should be added for said tags.
 > There can also be different categories of drums, which makes this much harder (watching [The8BitDrummer](https://www.youtube.com/channel/UCEHXNknwbsRu73QsakWIdzQ) as I wrote this section). 🥁 ❤️ - [Junior (@sudojunior)](https://github.com/sudojunior)
+
+```yml
+# option 1
+drums:
+  type: native-content
+  content: 🥁 
+
+# option 2
+# each ~.label should be unique to prevent key conflicts
+- label: drums
+  type: native-content
+  content: 🥁 
+
+# other variants
+
+- label: hehe
+  type: native-relative-image # width x height unknown how to keep relative, will explore options when experimenting / implementing
+# type: native-absolute-image
+  src: /assets/emotes/memes/hehe.png
+- label: lul # as an example
+  type: foreign-image # it is assumed to be an image
+  href: https://www.twitch.tv/creatorcamp/assets/uploads/lul.png
+```
 
 - `instrument:*`
 - `partial` - Part of the original *entry* or significant reference to said *entry*.
