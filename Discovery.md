@@ -433,6 +433,7 @@
 | Believer | Imagine Dragons | The Floppotron by Paweł Zadrożniak | Sep 9, 2017 | [YouTube](https://youtu.be/rvtf9ukSh7k) |
 | Mashup (x20) | Taylor Swift vs. Ed Sheeran | KHS ft. Alyson Stoner & Sam Tsui | Sep 27, 2017 | [YouTube](https://youtu.be/un7Jl8-Q644) |
 | Sweet Dreams | Eurythmics | The Floppotron by Paweł Zadrożniak | Oct 14, 2017 | [YouTube](https://youtu.be/oGfkPCZYfFw) |
+| On My Own | Panda Eyes | The8BitDrummer | Oct 25, 2017 | [YouTube](https://youtu.be/GYeILnI8ZY4) |
 
 ### 2018
 
