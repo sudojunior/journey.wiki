@@ -1,17 +1,41 @@
 ## API
 
-## Document API Structure
+## Document API Structure / Frontmatter
 
-### Book (/books/:year)
+Some categories may have been given options to which they can be constructed. They will be indicated with letters at the start of each option, sub category options may also be used to suggest further branching, either intended for the development of this site or as part of a discussion.
+
+### Recent changes
+
+- [[`d24cc042`](https://github.com/sudojunior/journey/commit/d24cc042f4e2bbbb59a0f9cd5e729492ae4bcbef)] `:language` is now in the production deployment, while immediate support is not expected - it will evolve as more entries are added as translations.
+
+### Common Variables
+
+If a variable is not included here, it may be given relevant context with what does exist.
+> i.e. `cover_artist` alludes to a derivative of `author` or `artist`
+
+- `:language` / `:lang` - the language the page would be written in
+- `:year` - the year a particular entry was 'released'
+- `:author` / `:artist` - the main contributor (individual, group, organization, etc.) to an entry
+- `:title` - the title of the entry itself (note that not all unicode characters may be supported in the url format)
+
+### Footnotes
+
+Footnote references are added as `*{n}` in the code blocks. Specific notes may be under a category, which may be noted as `*{category}/{n}` or in such a format that would make sense to a common reader understanding the given context.
+
+1. If there are multiple authors included for a particular entry, the main page is created for the primary contributor for said entry with *planned* redirects for secondary contributors.
+
+#### music/{n}
+
+1. How would this encompass other media types for the parent entry? (i.e. remixes, adaptations, etc.)
+
+### Book
 
 ```
-~ v1
-/:lang/books/:year
+a) /:language/books/:year/:author/:title
+b) /:language/books/:year/:title.md
+c) /:language/books/:year/:title
   /index.md
-  /:book_title.md
-~ v2
-/:lang/books/:year/:book_title
-  /index.md
+  /*
 ```
 
 ### Event (/events/:year)
@@ -45,14 +69,16 @@
     /index.md
     /:record_title.md
 ~ v2
-/:lang/music/:year
+/:language/music/:year
   /index.md
-  /:artist
+  /:artist *2
     /index.md
     /albums
       /:album_title
     /records
       /:record_title
+        /covers *1
+          /:cover_artist *2
 ```
 
 ### Person (/people/:year)
