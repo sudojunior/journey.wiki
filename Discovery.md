@@ -505,14 +505,22 @@
 ## Shows (/shows/:year/:??/:title)
 
 - Amazon Prime Video
-  - The Boys
+  - The Boys (Since 2019 / 2 seasons, 16 episodes)
+- BBC
+  - Doctor Who (1963 - 1989 / 26 seasons, 862 episodes | 97 missing <sup>[Wikipedia](https://en.wikipedia.org/wiki/Doctor_Who)</sup>)
+  - Doctor Who (Since 2005 / 12 *series*, 296 *stories* <sup>[Wikipedia](https://en.wikipedia.org/wiki/Doctor_Who)</sup>)
+- Channel 4
+  - The Big Bang Theory (2007 - 2019 on E4 / 12 seasons, 279 episodes -> Netflix)
 - Netflix
-  - Stranger Things
+  - Stranger Things (Since 2016 / 3 seasons, 34 episodes)
+  - The Umbrella Academy (Since 2019 / 2 seasons, 20 episodes)
 - YouTube
-- Disney+
+- Disney
   - Agent Carter
   - Agents of Shield
-  - WandaVision
+  - WandaVision (2020 - 2021 on Disney+ / 9 episodes)
+  - Phineas and Ferb (2007 - 2015 on Disney XD / 4 seasons, 130 episodes)
+  - Gravity Falls (2012 - 2016 on Disney XD / 2 seasons, 40 episodes)
 
 ## People (/people/:year/:name)
 
