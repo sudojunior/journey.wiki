@@ -98,10 +98,15 @@ end
 
 *Can be referred to as tags, flags, etc.*
 
+'Category' syntax: `{scope}:{label}` / `{scope}.{label}`
+Implications that groups can exist inside categories like `instrument:percussion:drums` are a possibility with how instrument groups could be indexed.
+> There can also be different categories of drums, which makes this much harder (watching [The8BitDrummer](https://www.youtube.com/channel/UCEHXNknwbsRu73QsakWIdzQ) as I wrote this section). 🥁 ❤️ - [Junior (@sudojunior)](https://github.com/sudojunior)
+
 - `instrument:*`
-- `partial`
-- `live` - 
+- `partial` - Part of the original *entry* or significant reference to said *entry*.
+- `live` - Played live (either at a venue or online : YouTube, Twitch, etc. - persistent VOD upload required for reference)
 - `blind` - First time playing the song
+- `one-take` - stated by the author to be one continuous take (does not include edits or splices), conflicts with `live`
 
 It should be noted that if someone does a repeat cover, it can probably be added.
 As an additional clause if it is a repeat of a partial cover, the new cover will be likely to replace it's existing cover reference.
