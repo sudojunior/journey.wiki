@@ -93,3 +93,16 @@ for path in [nil, "commits", "contributors"] do
   fetch_data.call path
 end
 ```
+
+### Use of entry 'modifiers'
+
+*Can be referred to as tags, flags, etc.*
+
+- `instrument:*`
+- `partial`
+- `live` - 
+- `blind` - First time playing the song
+
+It should be noted that if someone does a repeat cover, it can probably be added.
+As an additional clause if it is a repeat of a partial cover, the new cover will be likely to replace it's existing cover reference.
+> As an example, [TheDooo](https://www.youtube.com/channel/UCPKgIhTC3BdkAwMw6s-GEug)'s [partial cover](https://youtu.be/EwQ-ETXSpGA?t=23) (0:23 - 1:05) of [Fly Me To The Moon by Frank Sinatra](https://youtu.be/ZEcqHA7dbwM) on Omegle vs. [various uploads](https://youtu.be/6I6Kse15WRo) of the '[full](https://youtu.be/FiFY2uiDGWg)' [song](https://youtu.be/ZRiQu0dZScg) *despite the fact it has a collaboration (or many)*.
