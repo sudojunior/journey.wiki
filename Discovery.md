@@ -177,7 +177,7 @@
 | Sugar | Maroon 5 |
 | Havana | Camila Cabello & Young Thug |
 | Let Her Go | Passenger |
-| Happier | Marshmello & Bastille |
+| Happier | Marshmello & Bastille | | [Spotify](https://open.spotify.com/track/2dpaYNEQHiRxtZbfNsse99) |
 | Señorita | Shawn Mendes & Camila Cabello |
 | Without Me | Halsey |
 | Faded | Alan Walker |
@@ -254,6 +254,16 @@
 | Say You Do | Sigala ft. Imani Williams, DJ Fresh | Feb 5, 2016 | [YouTube (OMV)](https://youtu.be/F2QZKV3oRaU) |
 | Talk | Against The Current | Jun 5, 2015 | [YouTube](https://youtu.be/AqQbZcKQCnE) |
 | Stay High | Tove Lo | | |
+| Be There | Krewella | | [Spotify](https://open.spotify.com/track/7K0pKyU2oYG8TJHXXyEHGy) |
+| Pumped Up Kicks | Foster The People | | [Spotify](https://open.spotify.com/track/7w87IxuO7BDcJ3YUqCyMTT) |
+| Ascend | TheDooo | | [Spotify](https://open.spotify.com/track/4a4UrMYz1oLrdF1CzLcsGZ) |
+| Good Life | OneRepublic | | [Spotify](https://open.spotify.com/track/6OtCIsQZ64Vs1EbzztvAv4) |
+| Savior | Rise Against | | [Spotify](https://open.spotify.com/track/1vcxF91pWs9uNwDROuiCPB) |
+| Supermassive Black Hole | Muse | | [Spotify](https://open.spotify.com/track/3lPr8ghNDBLc2uZovNyLs9) |
+| Welcome to Wonderland | Anson Seabra | | [Spotify](https://open.spotify.com/track/3JfHYZKy5JmE5Fv4gDTCiz) |
+| Superheroes | The Script | | [Spotify](https://open.spotify.com/track/37sINbJZcFdHFAsVNsPq1i) |
+| Best Day Of My Life | American Authors | | [Spotify](https://open.spotify.com/track/5Hroj5K7vLpIG4FNCRIjbP) |
+| Good Riddance (Time of Your Life) | Green Day | | [Spotify](https://open.spotify.com/track/6ORqU0bHbVCRjXm9AjyHyZ) |
 
 #### Covers / Live / Mashups
 
@@ -274,6 +284,9 @@
 | Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
 | Beat It | Michael Jackson | Fall Out Boy | | |
 | Stay High | Tove Lo | Against The Current, Kurt Hugo Schneider | Oct 14, 2014 | [YouTube](https://youtu.be/ARO82lUakMw) |
+| Dancing In The Moonlight | Jubël & NEMY | June 22, 2018 | [Spotify](https://open.spotify.com/track/5ow0sNF1zSqp71Ix5jEXWU) |
+| Highscore | Teminite & Panda Eyes | The8BitDrummer | Sep 16, 2017 | [YouTube (VOD)](https://youtu.be/VP4sheq8VRI) |
+| On My Own | Panda Eyes | The8BitDrummer | Oct 25, 2017 | [YouTube (VOD)](https://www.youtu.be/GYeILnI8ZY4) |
 
 ### 1997
 
@@ -462,7 +475,7 @@
 | Someone You Loved | Lewis Capaldi | 2019 | [Spotify](https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf) |
 | Little Rover | The Stupendium | Feb 23, 2019 | [YouTube](https://youtu.be/SumgbxvEV04) |
 | I can't get enough | benny blanco, Selena Gomez, J Balvin, Tainy | Feb 28, 2019 | [YouTube](https://youtu.be/Tztc73r8348) |
-| Dance Monkey | Tones And I | May 10, 2019 | [YouTube (OMV)](https://youtu.be/q0hyYWKXF0Q) |
+| Dance Monkey | Tones And I | May 10, 2019 | [YouTube (OMV)](https://youtu.be/q0hyYWKXF0Q), [Spotify](https://open.spotify.com/track/2XU0oxnq2qxCpomAAuJY8K) |
 | Higher Love | Whitney Houston & Kygo | Jun 28, 2020 | [YouTube (OMV)](https://youtu.be/JR49dyo-y0E) |
 | Memories | Maroon 5 | Sep 20, 2019 | [YouTube](https://youtu.be/SlPhMPnQ58k) |
 
