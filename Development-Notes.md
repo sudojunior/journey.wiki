@@ -4,6 +4,14 @@
 
 Some categories may have been given options to which they can be constructed. They will be indicated with letters at the start of each option, sub category options may also be used to suggest further branching, either intended for the development of this site or as part of a discussion.
 
+A folder and file of the same name should not happen, if another page or a relevant file of said entry needs to be added the `./:title.md` should be moved to `./:title/index.md` *keeping the existing format*. Though in the future, it may be required to create folders for every entry - workarounds may be possible with what has already been done in the templating. Options indicating if it should be a file or folder are not shown for notation due to markup complexity - but imply the expected *conditional* outcome needed to decide if an entry should be a file or folder.
+
+---
+
+Currently unknown for how assets should be stored, but it should be under a common directory if it is to be shared among the different languages. `/assets{{ page.url }}/*`.
+
+`{origin} -> {destination}` indicates a redirect should be put in place, either manually by placing a file in the project or as part of the build sequence using a generator.
+
 ### Recent changes
 
 - [[`d24cc042`](https://github.com/sudojunior/journey/commit/d24cc042f4e2bbbb59a0f9cd5e729492ae4bcbef)] `:language` is now in the production deployment, while immediate support is not expected - it will evolve as more entries are added as translations.
@@ -12,6 +20,8 @@ Some categories may have been given options to which they can be constructed. Th
 
 If a variable is not included here, it may be given relevant context with what does exist.
 > i.e. `cover_artist` alludes to a derivative of `author` or `artist`
+
+If multiple variables exist within the same scope, it may refer to it's parent as a source of context.
 
 - `:language` / `:lang` - the language the page would be written in
 - `:year` - the year a particular entry was 'released'
@@ -27,69 +37,92 @@ Footnote references are added as `*{n}` in the code blocks. Specific notes may b
 #### music/{n}
 
 1. How would this encompass other media types for the parent entry? (i.e. remixes, adaptations, etc.)
+2. It is also likely that multiple instances of the same cover record can exist within the same year, to which I haven't decided what the workaround could be for that.
 
 ### Book
 
+Currently undecided if the url should include the primary contributor (\*1)
+
 ```
-a) /:language/books/:year/:author/:title
-b) /:language/books/:year/:title.md
-c) /:language/books/:year/:title
-  /index.md
-  /*
+/:language/books/:year
+a) /:author *1
+     /index.md
+     /:title.md
+     /:title
+       /index.md
+       /*
+b) /:title
+   /:title
+     /index.md
+     /*
+  *repeat options*
 ```
 
 ### Event (/events/:year)
 
 ```
-~ v1
-/:lang/events/:year
+/:language/events/:year
   /index.md
   /:event.md
+  /:event
+    /index.md
+    /*
 ```
 
-### Film (/films/:year)
+### Film
 
 ```
-~ v1
-/:lang/films/:year
+/:language/films/:year
   /index.md
   /:film_director
     /index.md
     /:title.md
-~ v2
+    /:title
+      /index.md
+      /*
 ```
 
-### Music (/music/:year)
+### Music
 
 ```
 ~ v1
-/:lang/music/:year
+/:language/music/:year
   /index.md
   /:aritst
     /index.md
-    /:record_title.md
+    /:title.md
+    /:title
+      /index.md
+      /*
 ~ v2
 /:language/music/:year
   /index.md
-  /:artist *2
+  /:author *1
     /index.md
-    /albums
-      /:album_title
-    /records
-      /:record_title
-        /covers *1
-          /:cover_artist *2
+    /albums -> ../#albums *wikipedia better refers to an author's releases as a discography*
+      /:title
+    /records -> ../#records
+      /:title
+        /covers -> ../#covers *music/1
+          /:cover_artist *1, *music/2
 ```
 
-### Person (/people/:year)
+### Person
+
+For `:person` to encompass an individual; group or organization, it would be better named as `:entity` implying more than one existence of the same type - in terms of programming (which would also mean the entire category would likely need to be renamed).
 
 ```
-/:lang/:year/people
+/:language/:year/people
   /index.md
   /:person.md
+  /:person
+    /index.md
+    /*
 ```
 
-### Shows (/shows/:year)
+### Shows
+
+The decision to make it *seasons* or *series* is likely to make template programming harder if both are chosen to be implemented *somehow*. To further complicate things here, [RWBY](https://roosterteeth.com/series/rwby) refers to *series* in the url... but *volumes* on the page and in context of lore.
 
 ```
 ~ v1
@@ -107,23 +140,26 @@ c) /:language/books/:year/:title
     /:show_title
       /index.md
       /episodes
-        /:episode_title
-        /:n -> ./:episode_title
+        /:title
+        /:n -> ./:title
       /(seasons|series)
         /:(season|series)
         /:n -> ./:(season|series)?
 ```
 
-### Video Games (/games/:year)
+### Video Games
+
+Unknown what *studio* should be, there can a possibility where multiple developers and multiple publishers are contributing to a single entry - therefore making the decision on who to make *primary contributor* much harder than intended.
 
 ```
-~ v1
 /:lang/games/:year
   /index.md
   /:studio
     /index.md
     /:title.md
-~ v2
+    /:title
+      /index.md
+      /*
 ```
 
 # Media Deployment
@@ -131,6 +167,7 @@ c) /:language/books/:year/:title
 ## ~
 
 - YouTube
+- Vimeo
 
 ## Films
 
@@ -177,25 +214,32 @@ c) /:language/books/:year/:title
   - attendees
 - films / movies
   - film / movie
+    - transcript?
     - cast
     - crew
 - music / tune(s)
-  - record
-    - lyrics
-  - album
+  - author(s) / artist(s)
+    - record
+      - covers
+      - lyrics/transcript?
+      - score(s)?
+    - album
 - person ~ people
 - *video* games
 
 ## Routes (Future)
 
+**OUTDATED**
+
 - /
-- /[-_:.$]
+- /[-_:.$] *shortcut routes*
 - /blog
 - /blog/:year/:month/:day/:title
 - /blog/:category/:year/:month/:day/:title
 - /docs
-- /docs/:article
-- /:year/:category
+- /docs/:article/**
+- /:year/:category/:author/:title
+- /:year/:category/:title
 - /:year/books
 - /:year/events
 - /:year/events/:event
@@ -212,5 +256,5 @@ c) /:language/books/:year/:title
 - /:year/shows/:director/:show/episodes
 - /:year/shows/:director/:show/episodes/:title
 - /:year/shows/:director/:show/episodes/:n - 304 ./:title
-- /:year/shows/:director/:show/(seasons|series)
+- /:year/shows/:director/:show/(seasons|series) -> 304 ../#~
 - /:year/shows/:director/:show/(seasons|series)/:n
