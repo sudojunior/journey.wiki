@@ -117,3 +117,15 @@ As an additional clause if it is a repeat of a partial cover, the new cover will
 As it has come to my attention that it is harder to link records together with embedded dictionaries and lists with multiple conditions. While having the feature of correctly formatting certain strings for any quantity of entities, it is not uniform with the underlying code of the ruby language, nor of the Jekyll environment.
 
 If deprecated, primary intention is to keep it archived and update it as necessary; but to keep it out of the mainstream template index (which would include title formatting and meta tags - specifically referring to how the title is constructed). Universal entry keys are a primary focus to ensure records can link together without having to check specific use cases (i.e. layout, check existence of fields and what type they are).
+
+### Transcript Tests
+
+#### Glob paths to match
+
+- `/*/*/*/(*.md|*/index.md)` as `/:lang/:category/:author/:title` ensure 4 argument match
+- `/*/music/*/records/(*.md|*/index.md)` as `/:lang/music/:author/records/:title`
+- `/*/shows/*/*/episodes/(*.md|*/index.md)` as `/:lang/shows/??/:title/episode/:episode`
+- `/*/films/*/(*.md|*/index.md)` as `/:lang/films/??/:title`
+- `!/(assets|tests)/**`
+- `!/.(github|bundle)/**`
+- `!/_(data|includes|layouts|sass)/**`
