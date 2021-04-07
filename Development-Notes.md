@@ -9,7 +9,7 @@
 
 Some categories may have been given options to which they can be constructed. They will be indicated with letters at the start of each option, sub category options may also be used to suggest further branching, either intended for the development of this site or as part of a discussion.
 
-A folder and file of the same name should not happen, if another page or a relevant file of said entry needs to be added the `./:title.md` should be moved to `./:title/index.md` *keeping the existing format*. Though in the future, it may be required to create folders for every entry - workarounds may be possible with what has already been done in the templating. Options indicating if it should be a file or folder are not shown for notation due to markup complexity - but imply the expected *conditional* outcome needed to decide if an entry should be a file or folder.
+A folder and file of the same name should not happen. If another page or a relevant file of said entry needs to be added, the `./:title.md` should be moved to `./:title/index.md` *keeping the existing format*. Though in the future, it may be required to create folders for every entry - workarounds may be possible with what has already been done in the templating. Options indicating if it should be a file or folder are not shown for notation due to markup complexity - but imply the expected *conditional* outcome needed to decide if an entry should be a file or folder.
 
 ---
 
