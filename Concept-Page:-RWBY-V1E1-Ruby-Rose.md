@@ -88,6 +88,9 @@ credits:
 - Some lines over lap or intersect with each other so the timestamp matching isn't exactly perfect for this.
 - Music lyrics, which would have referred to the speaker as `🎵`, shouldn't be used as a speaking entity.
   Which eventually should mean there is no speaker to be referenced to, therefore leaving `loop.speaker` blank or as an empty string.
+- Music listed as separate entries may be omitted from the transcript if there is a complete match with relative timings.  
+  But partial may still be mentioned, unless there is a common match across a sequence of episodes.
+  > For RWBY specifically, the end credits song *portion* is the main theme song for the entire volume / series.
 - Some lines immediately refer to a speaker rather than waiting for a name to be revealed.
   This is usually done if their involvement is not pivotal to the plot of the episode or series.
   > It is mostly in line with what Rooster Teeth has done anyway.
