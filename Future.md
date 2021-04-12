@@ -1,5 +1,7 @@
 - Multi language support
 - 'Universe / Franchise' record linking for `shows`, `films`, `books`, etc.
+  - Either by release or timeline chronology
+    > Timeline chronology will require a custom list to be crafted. 
 - Fallback attempt to find record links
   1. Focus on using document parameters (author, title, year)
   2. Fallback to using URL destructuring (:year, :category, :author, :title)
@@ -155,3 +157,27 @@ If deprecated, primary intention is to keep it archived and update it as necessa
 - `!/(assets|tests)/**`
 - `!/.(github|bundle)/**`
 - `!/_(data|includes|layouts|sass)/**`
+
+### Page redirects
+
+```yml
+redirect_from: !!str
+redirect_from:
+  - !!str
+```
+
+### Page disambiguation
+
+```yml
+layout: disambiguation
+# title: 
+options:
+  # plain string is resolved to ~.href,
+  # ~.label is resolved to the page title / compiled title
+  - /path/to/page1/
+
+  - href: /path/to/page2/
+    label: Page 2
+```
+
+There is a possibility to use a `_data/*.yml` file instead to then be fed directly into a generator descendant structure.
