@@ -91,6 +91,8 @@ credits:
 - Music listed as separate entries may be omitted from the transcript if there is a complete match with relative timings.  
   But partial may still be mentioned, unless there is a common match across a sequence of episodes.
   > For RWBY specifically, the end credits song *portion* is the main theme song for the entire volume / series.
+- Most of this transcript lines up with what Rooster Teeth already have on their own website.  
+  It is more likely that the [WebVTT](https://en.wikipedia.org/wiki/WebVTT) format was used instead as it is part of the W3C ([Component Spec](https://www.w3.org/TR/webvtt1/)).
 - Some lines immediately refer to a speaker rather than waiting for a name to be revealed.
   This is usually done if their involvement is not pivotal to the plot of the episode or series.
   > It is mostly in line with what Rooster Teeth has done anyway.
