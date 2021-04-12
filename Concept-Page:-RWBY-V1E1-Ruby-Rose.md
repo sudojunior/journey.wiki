@@ -33,7 +33,7 @@ credits:
     # if ~.appears_as is an array of strings, they should appear in the order the names appear in the transcript
     #   while this doesn't do anything in terms of flow to process the script itself, it's an ode to order of progression (and keeping to lore... most of the time)
     #   this can be determined when a character's name is stated in the transcript or on the video stream
-    # can also make use of {{ cast_member.played_by | slugify: "latin" }} which would provide a reasonable href if all pages were slugified as Netlify had wanted.
+    # can also make use of {{ cast_member.played_by | slugify: "latin" }} which would provide a reasonable href if all pages were slugified as Netlify had wanted. (Which now happens as part of the development cycle)
     - character: Lisa Lavender
       played_by: Jen Brown
     - character: Yang Xiao Long
