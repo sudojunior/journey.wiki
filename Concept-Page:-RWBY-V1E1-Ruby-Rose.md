@@ -13,7 +13,7 @@ There are a few dilemmas and concerns that should be resolved before this is dra
   - On the overview / title card it shows '{x} seasons'
   - On the selection of a group it shows 'volume {x}'
   - On the actual titles it shows 'V1:E1' where both volume and episode are present.
-  - On the url, the format uses 'rwby-season-*-episode-*` - which concludes that Rooster Teeth use 'season(s)' as an index key, but may have custom terms used on the frontmatter for the entire series.
+  - On the url, the format uses `rwby-season-*-episode-*` - which concludes that Rooster Teeth use 'season(s)' as an index key, but may have custom terms used on the frontmatter for the entire series.
 
 ```yml
 # this is a partial metadata profile of the episode 
