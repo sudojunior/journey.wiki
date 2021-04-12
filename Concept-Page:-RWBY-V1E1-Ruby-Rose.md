@@ -37,7 +37,7 @@ credits:
     - character: Lisa Lavender
       played_by: Jen Brown
     - character: Yang Xiao Long
-      appears_as: Blonde Girl
+      appears_as: [Blonde Girl, Yang]
       played_by: Barbara Dunkelman
     - character: Roman Torchwick
       appears_as: Crime Boss
