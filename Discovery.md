@@ -264,6 +264,7 @@
 | Superheroes | The Script | | [Spotify](https://open.spotify.com/track/37sINbJZcFdHFAsVNsPq1i) |
 | Best Day Of My Life | American Authors | | [Spotify](https://open.spotify.com/track/5Hroj5K7vLpIG4FNCRIjbP) |
 | Good Riddance (Time of Your Life) | Green Day | | [Spotify](https://open.spotify.com/track/6ORqU0bHbVCRjXm9AjyHyZ) |
+| Count To Three | The Chalkeaters, The Stupendium, Ellen McLain | Mar 29, 2021 | [YouTube](https://youtu.be/jpw2ebhTSKs), [Spotify](https://open.spotify.com/track/6E3TudlZucyt2fxE8Ljgw6) |
 
 #### Covers / Live / Mashups
 
@@ -476,8 +477,10 @@
 | Little Rover | The Stupendium | Feb 23, 2019 | [YouTube](https://youtu.be/SumgbxvEV04) |
 | I can't get enough | benny blanco, Selena Gomez, J Balvin, Tainy | Feb 28, 2019 | [YouTube](https://youtu.be/Tztc73r8348) |
 | Dance Monkey | Tones And I | May 10, 2019 | [YouTube (OMV)](https://youtu.be/q0hyYWKXF0Q), [Spotify](https://open.spotify.com/track/2XU0oxnq2qxCpomAAuJY8K) |
+| It Just Works (Bethesda / Todd Howard) | The Chalkeaters, Kyle Wright | Jun 10, 2019 | [YouTube](https://youtu.be/YPN0qhSyWy8) |
 | Higher Love | Whitney Houston & Kygo | Jun 28, 2020 | [YouTube (OMV)](https://youtu.be/JR49dyo-y0E) |
 | Memories | Maroon 5 | Sep 20, 2019 | [YouTube](https://youtu.be/SlPhMPnQ58k) |
+| Breathtaking | The Chalkeaters, Natalia Natchan | Nov 21, 2019 | [YouTube](https://youtu.be/XAqq5yqR-T4), [Spotify](https://open.spotify.com/track/76xan90JLNul1V8i3NK7WK) |
 
 #### Covers / Live / Mashups
 
@@ -502,6 +505,7 @@
 | Bang! | AJR | 2020 | [YouTube](https://youtu.be/4THFRpw68oQ) |
 | Death Bed (Coffee for Your Head) | Powfu, Beabadoobee | 8th Feb, 2020 | [YouTube](https://youtu.be/jJPMnTXl63E) |
 | Ava Max | Kings & Queens | Mar 27, 2020 | [YouTube (OMV)](https://youtu.be/jH1RNk8954Q) |
+| Doom Crossing: Eternal Horizons | The Chalkeaters, Natalia Natchan | Apr 15, 2020 | [YouTube (OMV)](https://youtu.be/U4lz8MN6MQA), [YouTube (Audio)](https://youtu.be/QydzTeVCeAA), [Spotify](https://open.spotify.com/track/7sVOXV0aWjuTYtCbZdxPQn) |
 | Your New Boyfriend | Wilbur Soot | ??? ??, 2020 | [YouTube](https://www.youtu.be/Xa0Swz3X1cQ) |
 
 #### Covers / Live / Mashups
@@ -515,6 +519,7 @@
 | Love On Top | Beyoncé | Pitch Perfect Cast | Aug 17, 2020 | [YouTube](https://youtu.be/sE59kPlblPI) |
 | Blinding Lights (2020 VMAs) | The Weeknd | ~ | Aug 31, 2020 | [YouTube](https://youtu.be/zFzwgFO2bsg) |
 | Toss A Coin To Your Witcher | Joey Batey | First to Eleven | Mar 12, 2020 | [YouTube](https://youtu.be/62pWRQ8fKPE) |
+| Doom Crossing: Eternal Horizons | The Chalkeaters, Natalia Natchan | May 12, 2020 | [YouTube (Live VOD)](https://youtu.be/Vdkev2c1SUo) | 
 
 ## Shows (/shows/:year/:??/:title)
 
