@@ -105,11 +105,9 @@
 | Issues | Julia Michaels |
 | Geronimo | Sheppard |
 | The Scientist | Coldplay |
-| Higher Love | Steve Winwood | May 30, 1986 |
 | Read all about it | Prof. Green, Emeli Sande |
 | Dance with me tonight | Olly Murs |
 | Mr. A | The Hoostiers |
-| Vincent | Don McLean | Oct 24, 1971 |
 | Vincent | Ellie Goulding |
 | Here comes the sun | The beatles |
 | Lego House | Ed Sheeran |
@@ -128,14 +126,6 @@
 | Wonder | Emeil Sande |
 | Twilight | Cover Drive |
 | Lean On | Major Lazer, MO, DJ Snake |
-| Want You Back (UK) | Cher Lloyd ft. Astro | Feb 17, 2012 | [YouTube](https://youtu.be/inwAc-ZBpx0) |
-| Want You Back (US) | Cher Lloyd | May 22, 2012 | [YouTube](https://youtu.be/LPgvNlrBfb0) |
-| Come On Eileen | Dexy's Midnight Runners | 1982 | [YouTube](https://youtu.be/GbpnAGajyMc) |
-| Girls Just Want To Have Fun | Cyndi Lauper | 1983 | [Spotify](https://open.spotify.com/track/4y1LsJpmMti1PfRQV9AWWe) |
-| Material Girl | Madonna | 1984 | [Spotify](https://open.spotify.com/track/22sLuJYcvZOSoLLRYev1s5) |
-| Let's Dance | David Bowie | 1983 |
-| The Man Who Sold The World | David Bowie | 1970 |
-| Heroes | David Bowie | 1977 |
 | Wake Me Up Before You Go-Go | Wham! |
 | Beat It | Michael Jackson |
 | Another One Bites The Dust | Queen |
@@ -150,34 +140,20 @@
 | The Chain | Fleetwood Mac |
 | Nothing Breaks Like a Heart | Mark Ronson ft. Miley Cyrus |
 | Departure (NCS Release) | Ezgod ft. evOke |
-| Died in Your Arms Tonight | Cutting Crew | Jul 25, 1986 | [YouTube](https://youtu.be/6dOwHzCHfgA) |
-| Africa | Toto | May 10, 1982 | [YouTube](https://youtu.be/FTQbiNvZqaY) |
 | Nothing's Gonna Stop Us Now | Starship |
 | Eye of the Tiger | Survivor |
 | Jump | Van Halen |
-| It's Been So Long | The Living Tombstone | 2015 | [YouTube](https://youtu.be/gk-aCL6eyGc) |
-| I Got No time | The Living Tombstone | 2016 | [YouTube](https://youtu.be/YREhVveHq9k) |
-| Show Yourself | CG5 | Sep 17, 2020 | [YouTube](https://youtu.be/6yvfU8xK_VQ) |
-| I Miss the Misery | Halestorm | 2012 | |
-| Waka Waka (This Time For Africa) [EN, ES] | Shakira & Freshlyground | 2010 | |
-| Girls Like You | Maroon 5 & Cardi B | 2018 | [YouTube](https://youtu.be/aJOTlE1K90k) |
 | Smooth Criminal | Michael Jackson |
 | Billie Jean | Micheal Jackson |
 | You Belong With Me | Taylor Swift |
 | See You Again | Wiz Khalifa & Charlie Puth |
 | 1-800-273-8255 | Logic, Alessia Cara, Khalid |
-| Sunflower | Post Malone, Swae Lee | Oct 18, 2018 | [YouTube (LMV)](https://youtu.be/ApXoWvfEYVU)
-| Stressed Out | twenty one pilots | Nov 10, 2015 |
-| Alone | Marshmello | May 13, 2016 |
-| Old Town Road | Lil Nas X ft. Billy Ray Cyrus | Dec 3, 2018 |
 | Uptown Funk | Mark Ronson & Bruno Mars |
-| We Don't Talk Anymore | Charlie Puth & Selena Gomez | May 24, 2016 | [YouTube (OMV)](https://youtu.be/3AtDnEC4zak) |
 | A Thousand Years | Christina Perri |
 | Symphony | Clean Bandit & Zara Larsson |
 | Sugar | Maroon 5 |
 | Havana | Camila Cabello & Young Thug |
 | Let Her Go | Passenger |
-| Happier | Marshmello & Bastille | | [Spotify](https://open.spotify.com/track/2dpaYNEQHiRxtZbfNsse99) |
 | Señorita | Shawn Mendes & Camila Cabello |
 | Without Me | Halsey |
 | Faded | Alan Walker |
@@ -195,8 +171,6 @@
 | Faded | Alan Walker |
 | Unforgettable | French Montana ft. Swae Lee |
 | Love the way you lie | Eminem ft. Rihanna |
-| Airplanes | B.o.B ft. Hayley Williams | Apr 10, 2010 |
-| Love me like you do | Ellie Goulding | Jan 7, 2015 |
 | Shontelle | Impossible |
 | Diamonds | Rihanna |
 | Human Nature | Michael Jackson |
@@ -208,10 +182,6 @@
 | All My Love | Cash Cash ft. Conor Maynard |
 | Numb | Linkin Park |
 | FRIENDS | Marshmello, Anne-Marie |
-| POP/STARS | K/DA ft. Madison Beer, (G)I-DLE, Jaria Burns | [YouTube](https://youtu.be/UOxkGD8qRB4) |
-| Legends Never Die | Against The Current | 2017 | [YouTube](https://youtu.be/r6zIGXun57U) |
-| Good In Goodbye | Madison Beer | Jan ?, 2020 | [YouTube](https://youtu.be/rQZJsOSw1pU) |
-| Summertime Sadness | Lana Del Ray |  | [YouTube](https://youtu.be/TdrL3QxjyVw) |
 | Video Games | Lana Del Ray |
 | Doin' Time | Lana Del Ray |
 | The One That Got Away | Katy Perry |
@@ -221,21 +191,7 @@
 | Taylor Swift | You Belong With Me |
 | Burn | Ellie Goulding |
 | Everything Has Changed | Taylor Swift ft. Ed Sheeran |
-| Before You Go | Lewis Capaldi | Nov 19, 2019 | [YouTube](https://youtu.be/Jtauh8GcxBY) |
-| Closer | The Chainsmokers ft. Halsey | Jul 29, 2016 | [YouTube](https://youtu.be/0zGcUoRlhmw) |
-| 22 | Taylor Swift | Mar 12, 2012 | [YouTube (OMV)](https://youtu.be/AgFeZr5ptV8) |
-| We Are Never Getting Back Together | Taylor Swift | Aug 13, 2012 | [YouTube (OMV)](https://youtu.be/WA4iX5D9Z64) |
-| Wings | Little Mix | Jul 25 / Aug 26, 2012 | [YouTube (OMV)](https://youtu.be/cOQDsmEqVt8) |
-| Ready or Not | Bridget Mendler | Aug 7, 2012 | [YouTube (OMV)](https://youtu.be/dPKG1-3LXBs) |
-| Hurricane | Bridget Mendler | Feb 12, 2013 | [YouTube (OMV)](https://youtu.be/t-njAuS7eTQ) |
-| Somebody To You | The Vamps ft. Demi Lovato |  | [YouTube (OMV)](https://youtu.be/0go2nfVXFgA) |
-| Give Your Heart a Break | Demi Lovato | 2012 | [YouTube (OMV)](https://youtu.be/1zfzka5VwRc) |
-| Up | Olly Murs ft. Demi Lovato | Dec 11, 2014 (YouTube) | [YouTube (OMV)](https://youtu.be/29GWMT0GB6s) |
-| Grace Kelly | MIKA | 2009 | [YouTube (OMV)](https://youtu.be/0CGVgAYJyjk) |
-| Happy Ending | MIKA | 2012 | [YouTube (OMV)](https://youtu.be/vzoYgasvKdo) |
-| Big Girl (You Are Beautiful) | MIKA | 2009 | [YouTube (OMV)](https://youtu.be/yDSK91mUNLU) |
 | Don't Stop | Fleetwood Mack |
-| Saihate Aini (JP) | RADWIMPS | | [YouTube (MV / Live)](https://youtu.be/5jKwQDiwPLY) |
 | Lighter | Nathan Dawe ft. KSI | | |
 | Alone Again | Alyssa Reid | |
 | How You Remind Me | Nickleback | | |
@@ -249,10 +205,6 @@
 | Lonely Is The Night | Billy Squier | | |
 | New Sensation | INXS | | |
 | 2002 | Anne-Marie | | |
-| Infinity | Guru Josh | Dec 18th, 1989 (wikipedia) | [YouTube](https://youtu.be/z2CIiES_xxk) |
-| How to deal with hate | Madilyn | Jan 23rd, 2021 | [YouTube](https://youtu.be/rW5zJgsZZuk) |
-| Say You Do | Sigala ft. Imani Williams, DJ Fresh | Feb 5, 2016 | [YouTube (OMV)](https://youtu.be/F2QZKV3oRaU) |
-| Talk | Against The Current | Jun 5, 2015 | [YouTube](https://youtu.be/AqQbZcKQCnE) |
 | Stay High | Tove Lo | | |
 | Be There | Krewella | | [Spotify](https://open.spotify.com/track/7K0pKyU2oYG8TJHXXyEHGy) |
 | Pumped Up Kicks | Foster The People | | [Spotify](https://open.spotify.com/track/7w87IxuO7BDcJ3YUqCyMTT) |
@@ -264,30 +216,58 @@
 | Superheroes | The Script | | [Spotify](https://open.spotify.com/track/37sINbJZcFdHFAsVNsPq1i) |
 | Best Day Of My Life | American Authors | | [Spotify](https://open.spotify.com/track/5Hroj5K7vLpIG4FNCRIjbP) |
 | Good Riddance (Time of Your Life) | Green Day | | [Spotify](https://open.spotify.com/track/6ORqU0bHbVCRjXm9AjyHyZ) |
+| Happier | Marshmello & Bastille | | [Spotify](https://open.spotify.com/track/2dpaYNEQHiRxtZbfNsse99) |
+| POP/STARS | K/DA ft. Madison Beer, (G)I-DLE, Jaria Burns | | [YouTube](https://youtu.be/UOxkGD8qRB4) |
+| Saihate Aini (JP) | RADWIMPS | | [YouTube (MV / Live)](https://youtu.be/5jKwQDiwPLY) |
+| Summertime Sadness | Lana Del Ray |  | [YouTube](https://youtu.be/TdrL3QxjyVw) |
+| Somebody To You | The Vamps ft. Demi Lovato |  | [YouTube (OMV)](https://youtu.be/0go2nfVXFgA) |
+| The Man Who Sold The World | David Bowie | 1970 |
+| Vincent | Don McLean | Oct 24, 1971 |
+| Africa | Toto | May 10, 1982 | [YouTube](https://youtu.be/FTQbiNvZqaY) |
+| Come On Eileen | Dexy's Midnight Runners | 1982 | [YouTube](https://youtu.be/GbpnAGajyMc) |
+| Girls Just Want To Have Fun | Cyndi Lauper | 1983 | [Spotify](https://open.spotify.com/track/4y1LsJpmMti1PfRQV9AWWe) |
+| Let's Dance | David Bowie | 1983 | |
+| Material Girl | Madonna | 1984 | [Spotify](https://open.spotify.com/track/22sLuJYcvZOSoLLRYev1s5) |
+| Higher Love | Steve Winwood | May 30, 1986 | |
+| Died in Your Arms Tonight | Cutting Crew | Jul 25, 1986 | [YouTube](https://youtu.be/6dOwHzCHfgA) |
+| Infinity | Guru Josh | Dec 18th, 1989 (wikipedia) | [YouTube](https://youtu.be/z2CIiES_xxk) |
+| Grace Kelly | MIKA | 2009 | [YouTube (OMV)](https://youtu.be/0CGVgAYJyjk) |
+| Want You Back (UK) | Cher Lloyd ft. Astro | Feb 17, 2012 | [YouTube](https://youtu.be/inwAc-ZBpx0) |
+| Airplanes | B.o.B ft. Hayley Williams | Apr 10, 2010 | |
+| Waka Waka (This Time For Africa) [EN, ES] | Shakira & Freshlyground | 2010 | |
+| 22 | Taylor Swift | Mar 12, 2012 | [YouTube (OMV)](https://youtu.be/AgFeZr5ptV8) |
+| Want You Back (US) | Cher Lloyd | May 22, 2012 | [YouTube](https://youtu.be/LPgvNlrBfb0) |
+| Ready or Not | Bridget Mendler | Aug 7, 2012 | [YouTube (OMV)](https://youtu.be/dPKG1-3LXBs) |
+| We Are Never Getting Back Together | Taylor Swift | Aug 13, 2012 | [YouTube (OMV)](https://youtu.be/WA4iX5D9Z64) |
+| Wings | Little Mix | Jul 25 / Aug 26, 2012 | [YouTube (OMV)](https://youtu.be/cOQDsmEqVt8) |
+| Happy Ending | MIKA | 2012 | [YouTube (OMV)](https://youtu.be/vzoYgasvKdo) |
+| Give Your Heart a Break | Demi Lovato | 2012 | [YouTube (OMV)](https://youtu.be/1zfzka5VwRc) |
+| I Miss the Misery | Halestorm | 2012 | |
+| Hurricane | Bridget Mendler | Feb 12, 2013 | [YouTube (OMV)](https://youtu.be/t-njAuS7eTQ) |
+| Up | Olly Murs ft. Demi Lovato | Dec 11, 2014 (YouTube) | [YouTube (OMV)](https://youtu.be/29GWMT0GB6s) |
+| Love me like you do | Ellie Goulding | Jan 7, 2015 | |
+| Stressed Out | twenty one pilots | Nov 10, 2015 |
+| It's Been So Long | The Living Tombstone | 2015 | [YouTube](https://youtu.be/gk-aCL6eyGc) |
+| Say You Do | Sigala ft. Imani Williams, DJ Fresh | Feb 5, 2016 | [YouTube (OMV)](https://youtu.be/F2QZKV3oRaU) |
+| We Don't Talk Anymore | Charlie Puth & Selena Gomez | May 24, 2016 | [YouTube (OMV)](https://youtu.be/3AtDnEC4zak) |
+| Closer | The Chainsmokers ft. Halsey | Jul 29, 2016 | [YouTube](https://youtu.be/0zGcUoRlhmw) |
+| Alone | Marshmello | May 13, 2016 | |
+| I Got No time | The Living Tombstone | 2016 | [YouTube](https://youtu.be/YREhVveHq9k) |
+| Legends Never Die | Against The Current | 2017 | [YouTube](https://youtu.be/r6zIGXun57U) |
+| Before You Go | Lewis Capaldi | Nov 19, 2019 | [YouTube](https://youtu.be/Jtauh8GcxBY) |
+| Sunflower | Post Malone, Swae Lee | Oct 18, 2018 | [YouTube (LMV)](https://youtu.be/ApXoWvfEYVU) |
+| Old Town Road | Lil Nas X ft. Billy Ray Cyrus | Dec 3, 2018 |
+| Girls Like You | Maroon 5 & Cardi B | 2018 | [YouTube](https://youtu.be/aJOTlE1K90k) |
+| Good In Goodbye | Madison Beer | Jan ?, 2020 | [YouTube](https://youtu.be/rQZJsOSw1pU) |
+| Show Yourself | CG5 | Sep 17, 2020 | [YouTube](https://youtu.be/6yvfU8xK_VQ) |
+| How to deal with hate | Madilyn | Jan 23rd, 2021 | [YouTube](https://youtu.be/rW5zJgsZZuk) |
 | Count To Three | The Chalkeaters, The Stupendium, Ellen McLain | Mar 29, 2021 | [YouTube](https://youtu.be/jpw2ebhTSKs), [Spotify](https://open.spotify.com/track/6E3TudlZucyt2fxE8Ljgw6) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-| Discord | Eurobeat Brony | The Living Tombstone ft. Eurobeat Brony | Jan 21, 2012 | [YouTube](https://youtu.be/xPfMb50dsOk) |
-| Call Me Maybe | Carly Rae Jepsen | Megan Nicole | Mar 23, 2012 | [YouTube](https://youtu.be/1DAh7eYoxi0) |
-| What Makes You Beautiful | One Direction | Megan Nicole | Apr 11, 2012 | [YouTube](https://youtu.be/ccYdDBRTiQU) |
-| Glad You Came | The Wanted | Megan Nicole | May 6, 2012 | [YouTube](https://youtu.be/abhzrY_Ynew) |
-| Starships | Nicki Minaj | Megan Nicole and Lindsey Stirling | Jun 10, 2012 | [YouTube](https://youtu.be/Dy7_KFcT6iA) |
-| One Thing | One Direction | Megan Nicole and Jason Chen | Jul 8, 2012 | [YouTube](https://youtu.be/_hOdfTMu4RY) |
-| Good Time | Owl City and Carly Rae Jepsen | Megan Nicole | Jul 26, 2012 | [YouTube](https://youtu.be/Dy7_KFcT6iA) |
-| Moves Like Jagger -> Screw the Nether | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
-| One More Night | Maroon 5 | Alex Goot & Friends | Sep 29, 2012 | [YouTube](https://youtu.be/AZHmNcb8Krc) |
-| Titanium | David Guetta ft. Sia | Megan Nicole | Nov 4, 2012 | [YouTube](https://youtu.be/fl8G2UKgXeQ) |
-| We Don't Talk Anymore | Charlie Puth & Selena Gomez | ~ | Jul 19, 2016 | [YouTube](https://youtu.be/i_yLpCLMaKk)
-| POP/STARS (Opening Ceremony) | K/DA | ~ | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
-| Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
 | Beat It | Michael Jackson | Fall Out Boy | | |
-| Stay High | Tove Lo | Against The Current, Kurt Hugo Schneider | Oct 14, 2014 | [YouTube](https://youtu.be/ARO82lUakMw) |
-| Dancing In The Moonlight | Toploader | Jubël & NEMY | June 22, 2018 | [Spotify](https://open.spotify.com/track/5ow0sNF1zSqp71Ix5jEXWU) |
-| Highscore | Teminite & Panda Eyes | The8BitDrummer | Sep 16, 2017 | [YouTube (VOD)](https://youtu.be/VP4sheq8VRI) |
-| On My Own | Panda Eyes | The8BitDrummer | Oct 25, 2017 | [YouTube (VOD)](https://www.youtu.be/GYeILnI8ZY4) |
 
 ### 1997
 
@@ -295,6 +275,7 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
+| Heroes | David Bowie | 1977 |
 | Brimful of Asha | Cornershop | 1997 | [Spotify](https://open.spotify.com/track/3Zh5cecN8TqelTN30SJUww) |
 | Bitter Sweet Symphony | The Verve | 1997 | [Spotify](https://open.spotify.com/track/57iDDD9N9tTWe75x6qhStw)
 
@@ -311,6 +292,7 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | Love Song | Sara Bareilles | Nov 8, 2009 | [YouTube](https://youtu.be/qi7Yh16dA0w) |
+| Big Girl (You Are Beautiful) | MIKA | 2009 | [YouTube (OMV)](https://youtu.be/yDSK91mUNLU) |
 
 #### Covers / Live / Mashups
 
@@ -351,6 +333,29 @@
 | Come On Eileen (Live Cover) | Dexys Midnight Runners | Sugarland & Sara Bareilles | Aug 1, 2011 (YouTube) | [YouTube](https://youtu.be/TMDqkBjvdMg) |
 | Without You | David Guetta ft. Usher | Megan Nicole | Nov 21, 2011 (YouTube) | [YouTube](https://youtu.be/UcSeaPB9BRE) |
 
+### 2012
+
+#### Records
+
+| Title | Author(s) | Released | Media Upload |
+| ----- | --------- | -------- | ------------ |
+|  |  |  |  |
+
+#### Covers / Live / Mashups / Parodies
+
+| Title | Author(s) | Performer(s) | Released | Media Upload |
+| ----- | --------- | ------------ | -------- | ------------ |
+| Discord | Eurobeat Brony | The Living Tombstone ft. Eurobeat Brony | Jan 21, 2012 | [YouTube](https://youtu.be/xPfMb50dsOk) |
+| Call Me Maybe | Carly Rae Jepsen | Megan Nicole | Mar 23, 2012 | [YouTube](https://youtu.be/1DAh7eYoxi0) |
+| What Makes You Beautiful | One Direction | Megan Nicole | Apr 11, 2012 | [YouTube](https://youtu.be/ccYdDBRTiQU) |
+| Glad You Came | The Wanted | Megan Nicole | May 6, 2012 | [YouTube](https://youtu.be/abhzrY_Ynew) |
+| Starships | Nicki Minaj | Megan Nicole and Lindsey Stirling | Jun 10, 2012 | [YouTube](https://youtu.be/Dy7_KFcT6iA) |
+| One Thing | One Direction | Megan Nicole and Jason Chen | Jul 8, 2012 | [YouTube](https://youtu.be/_hOdfTMu4RY) |
+| Good Time | Owl City and Carly Rae Jepsen | Megan Nicole | Jul 26, 2012 | [YouTube](https://youtu.be/Dy7_KFcT6iA) |
+| Moves Like Jagger -> Screw the Nether | Maroon 5 | The Yogscast | Aug 13, 2012 | [YouTube](https://youtu.be/gqELqRCnW6g) |
+| One More Night | Maroon 5 | Alex Goot & Friends | Sep 29, 2012 | [YouTube](https://youtu.be/AZHmNcb8Krc) |
+| Titanium | David Guetta ft. Sia | Megan Nicole | Nov 4, 2012 | [YouTube](https://youtu.be/fl8G2UKgXeQ) |
+
 ### 2013
 
 #### Records
@@ -364,11 +369,11 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| 22 | Taylor Swift | KHS, Alex Goot, Sam Tsui, Chrissy (ATC), King The Kid | Jun 8, 2013 | [YouTube](https://youtu.be/Wkecou9v_jk) |
 | 22 | Taylor Swift | The Vamps | Mar 14, 2013 | [YouTube](https://youtu.be/_CiyDlUle-8) |
 | Just Give Me A Reason | Pink & Nate Russ | Megan Nicole, Jason Chen | Apr 11, 2013 | [YouTube](https://youtu.be/AG7ihOkT2YQ) |
 | Heart Attack | Demi Lovato | KHS, Sam Tsui, ATC | Apr 28, 2013 | [YouTube](https://youtu.be/jDELybyZ4oU) |
 | Mirrors | Justin Timberlake | Boyce Avenue ft. Fifth Harmony | May 12, 2013 | [YouTube](https://youtu.be/fvEZUbzqqyM) |
-| 22 | Taylor Swift | KHS, Alex Goot, Sam Tsui, Chrissy (ATC), King The Kid | Jun 8, 2013 | [YouTube](https://youtu.be/Wkecou9v_jk) |
 | Royals | Lorde | Megan Nicole and Madilyn Bailey | Oct 15, 2013 | [YouTube](https://youtu.be/U9yslccmuzQ) |
 
 ### 2014
@@ -385,6 +390,7 @@
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
 | Counting Stars | OneRepublic | Alex Goot, Kurt Schneider, Chrissy (ATC) | Jan 25, 2014 | [YouTube](https://youtu.be/cSLAO7zxS2M) |
+| Stay High | Tove Lo | Against The Current, Kurt Hugo Schneider | Oct 14, 2014 | [YouTube](https://youtu.be/ARO82lUakMw) |
 | Shake It Off | Taylor Swift | KHS, ATC | Nov 2, 2014 | [YouTube](https://youtu.be/T7HiMv5jygk) |
 
 ### 2015
@@ -394,10 +400,11 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | Fight Song | Rachel Platten | Feb 19, 2015 | [YouTube](https://youtu.be/xo1VInw-SKc) |
+| I Really Like You | Carly Rae Jepsen | Mar 7, 2015 (YouTube) | [YouTube](https://youtu.be/qV5lzRHrGeg) |
 | Escape | Megan Nicole | Mar 23, 2015 | [YouTube](https://youtu.be/hpsbUpZ621o) |
 | Somewhere to Run | Krewella | Mar 23, 2015 | [YouTube (OMV)](https://youtu.be/btkZoP9f8lc) |
-| I Really Like You | Carly Rae Jepsen | Mar 7, 2015 (YouTube) | [YouTube](https://youtu.be/qV5lzRHrGeg) |
 | Waiting For Love | Avicii | May 22, 2015 | [YouTube](https://youtu.be/cHHLHGNpCSA) |
+| Talk | Against The Current | Jun 5, 2015 | [YouTube](https://youtu.be/AqQbZcKQCnE) |
 | Run Away With Me | Carly Rae Jepsen | Jul 17, 2015 (YouTube) | [YouTube](https://youtu.be/TeccAtqd5K8) |
 
 #### Covers / Live / Mashups
@@ -421,6 +428,7 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| We Don't Talk Anymore | Charlie Puth & Selena Gomez | ~ | Jul 19, 2016 | [YouTube](https://youtu.be/i_yLpCLMaKk) |
 | Closer | The Chainsmokers ft. Halsey | ~ | Aug 28, 2016 | [YouTube](https://youtu.be/agFMqNB9BYM) |
 | Closer | The Chainsmokers ft. Halsey | Walk off the Earth | Aug 31, 2016 | [YouTube](https://youtu.be/H6wj2weYizI) |
 | Brave (The RED Tour) | Sara Bareilles | Taylor Swift & Sara Bareilles | 25th Dec, 2016 (Upload Date) | [YouTube Ref](https://youtu.be/eZgc8-ry3rc) |
@@ -432,10 +440,10 @@
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
 | Shape of You | Ed Sheeran | Jan 6, 2017 | [YouTube (OMV)](https://youtu.be/JGwWNGJdvx8) |
+| Good Life | Kehlani & G-Easy | Mar 17, 2017 | [YouTube (OMV)](https://youtu.be/FG9M0aEpJGE) |
 | Coffee | Beabadoobee | 2017 (Spotify); Mar 26, 2020 (YouTube) | [YouTube (OMV)](https://youtu.be/C6CeA6vRtW4) |
 | Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
 | Perfect | Ed Sheeran | Sep 26, 2017 | [YouTube (OMV)](https://youtu.be/2Vv-BfVoq4g) |
-| Good Life | Kehlani & G-Easy | Mar 17, 2017 | [YouTube (OMV)](https://youtu.be/FG9M0aEpJGE) |
 
 #### Covers / Live / Mashups
 
@@ -445,9 +453,11 @@
 | Saihate Aini (JP) | RADWIMPS | kobasolo ft. Harucha | May 25, 2017 | [YouTube](https://youtu.be/c1xVsgekJr0) |
 | Mashup | Various Artists | Conor Maynard vs. Madison Beer | Sep 25, 2017 | [YouTube](https://youtu.be/AoQMHzkj2x0) |
 | Believer | Imagine Dragons | The Floppotron by Paweł Zadrożniak | Sep 9, 2017 | [YouTube](https://youtu.be/rvtf9ukSh7k) |
+| Highscore | Teminite & Panda Eyes | The8BitDrummer | Sep 16, 2017 | [YouTube (VOD)](https://youtu.be/VP4sheq8VRI) |
 | Mashup (x20) | Taylor Swift vs. Ed Sheeran | KHS ft. Alyson Stoner & Sam Tsui | Sep 27, 2017 | [YouTube](https://youtu.be/un7Jl8-Q644) |
 | Sweet Dreams | Eurythmics | The Floppotron by Paweł Zadrożniak | Oct 14, 2017 | [YouTube](https://youtu.be/oGfkPCZYfFw) |
 | On My Own | Panda Eyes | The8BitDrummer | Oct 25, 2017 | [YouTube](https://youtu.be/GYeILnI8ZY4) |
+| POP/STARS (Opening Ceremony) | K/DA | ~ | 2017 | [YouTube](https://youtu.be/p9oDlvOV3qs) |
 
 ### 2018
 
@@ -462,6 +472,7 @@
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| Dancing In The Moonlight | Toploader | Jubël & NEMY | June 22, 2018 | [Spotify](https://open.spotify.com/track/5ow0sNF1zSqp71Ix5jEXWU) |
 | Freedom! '90 / Cups | George Michael / Pitch Perfect Cast | Pitch Perfect Cast & The Voice | Aug 23, 2018 | [YouTube](https://youtu.be/Mjlsmets--0) |
 
 ### 2019
@@ -470,31 +481,32 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
-| 100 Bad Days | AJR | 2019 | [YouTube](https://youtu.be/2c4dB52ehAE) |
-| If The World Was Ending | JP Saxe ft. Julia Michaels | 2019 | [YouTube (OMV)](https://youtu.be/1jO2wSpAoxA) |
-| Put It All On Me | Ed Sheeran feat. Ella Mai | 2019 | [YouTube](https://youtu.be/ryJgDL9jzKk) |
-| Someone You Loved | Lewis Capaldi | 2019 | [Spotify](https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf) |
+| BOWSETTE | The Chalkeaters, M-G UniNew & Nekro G | Jan 17, 2019 | [YouTube](https://youtu.be/j6PrrulYHmc) |
 | Little Rover | The Stupendium | Feb 23, 2019 | [YouTube](https://youtu.be/SumgbxvEV04) |
 | I can't get enough | benny blanco, Selena Gomez, J Balvin, Tainy | Feb 28, 2019 | [YouTube](https://youtu.be/Tztc73r8348) |
 | Dance Monkey | Tones And I | May 10, 2019 | [YouTube (OMV)](https://youtu.be/q0hyYWKXF0Q), [Spotify](https://open.spotify.com/track/2XU0oxnq2qxCpomAAuJY8K) |
 | It Just Works (Bethesda / Todd Howard) | The Chalkeaters, Kyle Wright | Jun 10, 2019 | [YouTube](https://youtu.be/YPN0qhSyWy8) |
-| Higher Love | Whitney Houston & Kygo | Jun 28, 2020 | [YouTube (OMV)](https://youtu.be/JR49dyo-y0E) |
 | Memories | Maroon 5 | Sep 20, 2019 | [YouTube](https://youtu.be/SlPhMPnQ58k) |
 | Breathtaking | The Chalkeaters, Natalia Natchan | Nov 21, 2019 | [YouTube](https://youtu.be/XAqq5yqR-T4), [Spotify](https://open.spotify.com/track/76xan90JLNul1V8i3NK7WK) |
+| 100 Bad Days | AJR | 2019 | [YouTube](https://youtu.be/2c4dB52ehAE) |
+| If The World Was Ending | JP Saxe ft. Julia Michaels | 2019 | [YouTube (OMV)](https://youtu.be/1jO2wSpAoxA) |
+| Put It All On Me | Ed Sheeran feat. Ella Mai | 2019 | [YouTube](https://youtu.be/ryJgDL9jzKk) |
+| Someone You Loved | Lewis Capaldi | 2019 | [Spotify](https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
-| Strangers (Glastonbury) | Sigrid | ~ | 2019 | [YouTube](https://youtu.be/oEC6zOhHydI) |
-| Party In The USA / Old Town Road / Panini | Miley Cyrus, Billy Ray Cyrus & Lil Nas X | ~ | 2019 | [YouTube](https://youtu.be/4GbZGloCM8M) |
 | Discord (Remix/Cover) | Eurobeat Brony | CG5 ft. DAGames & RichaddEB | Feb 1, 2019 | [YouTube](https://youtu.be/WcOXmr4yxWE) |
 | It's Been So Long (FNAF Remix/Cover) | The Living Tombstone | CG5 | Apr 24, 2020 | [YouTube](https://youtu.be/3HrBcQwJjhg) |
 | We Can't Stop | Miley Cyrus | Miley Cyrus ft. Charlie XCX | May 26, 2019 | [YouTube](https://youtu.be/u6pTRxl7h8g) |
 | Wrecking Ball | Miley Cyrus | ~ | Jun 30, 2019 | [YouTube](https://youtu.be/aVofPIGwEnA) |
+| Old Town Road | Lil Nas X, Billy Ray Cyrus | Walk off the Earth | Apr 19, 2019 | [YouTube](https://youtu.be/hRXv_VU35Lw) |
 | Fallen Kingdom | CaptainSparklez & TryHardNinja | CG5 | Aug 21, 2019 | [YouTube](https://youtu.be/gpd1zDtvd1U) |
 | Higher Love (Live Lounge Cover) | Whitney Houston & Kygo | Mark Ronson ft. YEBBA | Sep 19, 2019 | [YouTube](https://youtu.be/BgLJzvjjk4I) |
 | I Don't Care | Ed Sheeran ft. Justin Bieber | Walk off the Earth | Sep 30, 2019 | [YouTube](https://youtu.be/RmZDZ4zvCXs) |
+| Strangers (Glastonbury) | Sigrid | ~ | 2019 | [YouTube](https://youtu.be/oEC6zOhHydI) |
+| Party In The USA / Old Town Road / Panini | Miley Cyrus, Billy Ray Cyrus & Lil Nas X | ~ | 2019 | [YouTube](https://youtu.be/4GbZGloCM8M) |
 
 ### 2020
 
@@ -502,24 +514,25 @@
 
 | Title | Author(s) | Released | Media Upload |
 | ----- | --------- | -------- | ------------ |
-| Bang! | AJR | 2020 | [YouTube](https://youtu.be/4THFRpw68oQ) |
 | Death Bed (Coffee for Your Head) | Powfu, Beabadoobee | 8th Feb, 2020 | [YouTube](https://youtu.be/jJPMnTXl63E) |
 | Ava Max | Kings & Queens | Mar 27, 2020 | [YouTube (OMV)](https://youtu.be/jH1RNk8954Q) |
 | Doom Crossing: Eternal Horizons | The Chalkeaters, Natalia Natchan | Apr 15, 2020 | [YouTube (OMV)](https://youtu.be/U4lz8MN6MQA), [YouTube (Audio)](https://youtu.be/QydzTeVCeAA), [Spotify](https://open.spotify.com/track/7sVOXV0aWjuTYtCbZdxPQn) |
-| Your New Boyfriend | Wilbur Soot | ??? ??, 2020 | [YouTube](https://www.youtu.be/Xa0Swz3X1cQ) |
+| Higher Love | Whitney Houston & Kygo | Jun 28, 2020 | [YouTube (OMV)](https://youtu.be/JR49dyo-y0E) |
+| Bang! | AJR | 2020 | [YouTube](https://youtu.be/4THFRpw68oQ) |
+| Your New Boyfriend | Wilbur Soot | 2020 | [YouTube](https://www.youtu.be/Xa0Swz3X1cQ) |
 
 #### Covers / Live / Mashups
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| Toss A Coin To Your Witcher | Joey Batey | First to Eleven | Mar 12, 2020 | [YouTube](https://youtu.be/62pWRQ8fKPE) |
 | Don't Start Now | Dua Lipa | Walk off the Earth | Apr 10, 2020 | [YouTube](https://youtu.be/f5PX7E8I4iI) |
 | If The World Was Ending | JP Saxe, Julia Michaels | ~ | Apr 15, 2020 | [YouTube](https://youtu.be/uhnyrGmyv9o) |
 | If The World Was Ending | JP Saxe, Julia Michaels | ~ & Friends | Apr 30, 2020 | [YouTube](https://youtu.be/uZb7we7O8hk) |
+| Doom Crossing: Eternal Horizons | The Chalkeaters, Natalia Natchan | May 12, 2020 | [YouTube (Live VOD)](https://youtu.be/Vdkev2c1SUo) | 
 | Radio 1 Dance Weekend Mashup | Becky Hill ft. Various Artists | Becky Hill | Aug 1, 2020 | [YouTube](https://youtu.be/fvBhgaWHCsw) |
 | Love On Top | Beyoncé | Pitch Perfect Cast | Aug 17, 2020 | [YouTube](https://youtu.be/sE59kPlblPI) |
 | Blinding Lights (2020 VMAs) | The Weeknd | ~ | Aug 31, 2020 | [YouTube](https://youtu.be/zFzwgFO2bsg) |
-| Toss A Coin To Your Witcher | Joey Batey | First to Eleven | Mar 12, 2020 | [YouTube](https://youtu.be/62pWRQ8fKPE) |
-| Doom Crossing: Eternal Horizons | The Chalkeaters, Natalia Natchan | May 12, 2020 | [YouTube (Live VOD)](https://youtu.be/Vdkev2c1SUo) | 
 
 ## Shows (/shows/:year/:??/:title)
 
