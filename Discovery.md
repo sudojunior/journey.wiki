@@ -530,6 +530,7 @@ Options are being explored to use a Google Sheet (or similar software) to handle
 
 | Title | Author(s) | Performer(s) | Released | Media Upload |
 | ----- | --------- | ------------ | -------- | ------------ |
+| Warriors (2020 Cinematic) | Imagine Dragons | 2WEI, Edda Hayes | Jan 9, 2020 | [YouTube](https://youtu.be/aR-KAldshAE) |
 | Toss A Coin To Your Witcher | Joey Batey | First to Eleven | Mar 12, 2020 | [YouTube](https://youtu.be/62pWRQ8fKPE) |
 | Don't Start Now | Dua Lipa | Walk off the Earth | Apr 10, 2020 | [YouTube](https://youtu.be/f5PX7E8I4iI) |
 | If The World Was Ending | JP Saxe, Julia Michaels | ~ | Apr 15, 2020 | [YouTube](https://youtu.be/uhnyrGmyv9o) |
