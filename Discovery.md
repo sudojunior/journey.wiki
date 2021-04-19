@@ -1,5 +1,8 @@
 *Index by release date. If `nil` or blank, move to the end of the table.*
 
+Options are being explored to use a Google Sheet (or similar software) to handle the entry tracking.
+> Use of such a system would help with tracking requested entries and translation progress.
+
 ## Books (/books/:year/:??/:title)
 
 ## Content Creator (/??/:year/:creator/:??)
