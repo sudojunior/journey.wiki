@@ -9,6 +9,16 @@
   - Event (/events) recurrence
   - Film (/films), Book (/books), Show (/shows), Video Games (/games) franchise tracking
 
+### 404 page
+
+It needs to happen, question is how would it support locales?
+> Could run the same redirect protocol through the base page in 404, or the more complex route of declaring the data file and then identifying what language is *trying* to be used (if it doesn't exist, use English as a default). Another alternative would be use the JavaScript runtime, but that has multiple uncertainties with how it might not be able to identify the layout nor the language.
+
+```html
+{% assign language = page.url | split: "/" | first %}
+{{ site.data.i18n.error_page[language] }}
+```
+
 ### Subtitles / Captions to video and/or audio content
 
 [Ref to tag blocks on jekyllrb docs](https://jekyllrb.com/docs/plugins/tags/#tag-blocks)
