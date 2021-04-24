@@ -72,6 +72,15 @@ Options are being explored to use a Google Sheet (or similar software) to handle
 
 ## Films (/films/:year/:(director|publisher|studio)/:title)
 
+- The Hitman's Bodyguard (2017)
+- Army of the Dead (Zack Snyder / May 21, 2021)
+- The Hitman's Wife's Bodyguard (2021)
+- Wrath of Man (Guy Richie / 2021)
+- Suicide Squad
+- The Suicide Squad (2021)
+- The Dark Knight
+- MORTAL KOMBAT (2021)
+
 ## Music (/music/:year/:artist/:title)
 
 <!--
@@ -553,12 +562,15 @@ Options are being explored to use a Google Sheet (or similar software) to handle
   - Stranger Things (Since 2016 / 3 seasons, 34 episodes)
   - The Umbrella Academy (Since 2019 / 2 seasons, 20 episodes)
 - YouTube
-- Disney
+- Disney / Marvel
   - Agent Carter
   - Agents of Shield
   - WandaVision (2020 - 2021 on Disney+ / 9 episodes)
   - Phineas and Ferb (2007 - 2015 on Disney XD / 4 seasons, 130 episodes)
   - Gravity Falls (2012 - 2016 on Disney XD / 2 seasons, 40 episodes)
+- Unknown
+  - Daredevil (2016)
+  - The Punisher
 
 ## People (/people/:year/:name)
 
