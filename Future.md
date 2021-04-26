@@ -9,6 +9,12 @@
   - Event (/events) recurrence
   - Film (/films), Book (/books), Show (/shows), Video Games (/games) franchise tracking
 
+### Music Mashups
+
+- How are artists with covers for multiple entries covered?
+- How are these entries indexed?
+  - Observations on how live events could allow mashups to function in a similar way, but where the file should be placed remains to be said.
+
 ### 404 page
 
 It needs to happen, question is how would it support locales?
