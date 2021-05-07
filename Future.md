@@ -199,3 +199,25 @@ options:
 ```
 
 There is a possibility to use a `_data/*.yml` file instead to then be fed directly into a generator descendant structure.
+
+### Process to request opt-in / opt-out
+
+*Entries are passively added, but an author can choose to remove their existing entiries or suspend new entries from being added.*
+
+> It may be possible for an entry author / contributor to do it themselves, but such process would require the acting account to be proven via external means of verification (Twitter account, Keybase, YouTube upload, etc.).
+>
+> *This process is not likely to take proof from networks such as Instagram, Facebook, Tiktok. - It's just that I don't use them, and access to such upload is not guaranteed with some of the access modifiers.*
+
+The author(s) themselves must either send me a message via email (found my profile) as a means of formal documentation.
+
+For those choosing to opt-out of having their contributions listed here (or to be included in such contributions), you agree that your identifiable name is to be listed in a common contributions file that others can refer to in order to check if your name is there and to prevent further contributions listed with your name.
+
+This process is expected to be a little patchy and is likely to adapt as time passes.
+
+### Author made contributions
+
+*This focuses on contributions made to entries by their own author(s).*
+
+While we would like to encourage new contributors to explore the versibility of git as an ecosystem, we welcome any contributions from the authors themselves.
+
+This is likely to adapt with a detail rich guide on how to contribute, some pointers for writing and structure on various file types and the style in which contributors write.
