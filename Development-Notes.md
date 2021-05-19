@@ -5,6 +5,12 @@
 
 ## API
 
+### Synchronizing transcript using Spotify?
+
+To my knowledge, there is no *consumer* method to effectively determine the current position of the song (on the page) without having to query the API. Both running a check to see if the song matches to the song on the page and if the song is *being* played. In addition to that, current track progress can be found in the request as well as the total duration of said song.
+
+> Upon inspecting the embed structure, the timestamp can be retrieved *in the reversed format* using `.dn` as a class query **within** the iframe. That aside, I'm not sure how to query the iframe itself... nor if this is allowed by spotify as a company.
+
 ## Document API Structure / Frontmatter
 
 Some categories may have been given options to which they can be constructed. They will be indicated with letters at the start of each option, sub category options may also be used to suggest further branching, either intended for the development of this site or as part of a discussion.
