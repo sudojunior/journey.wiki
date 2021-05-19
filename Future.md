@@ -218,6 +218,10 @@ This process is expected to be a little patchy and is likely to adapt as time pa
 
 *This focuses on contributions made to entries by their own author(s).*
 
-While we would like to encourage new contributors to explore the versibility of git as an ecosystem, we welcome any contributions from the authors themselves.
+We are not an organization like Wikipedia that requires someone other than yourself to contribute to such page, but we do expect you to be honest and truthful to the project's goals. While we would like to encourage new contributors to explore the versibility of git as an ecosystem, we welcome any contributions from the authors themselves.
 
 This is likely to adapt with a detail rich guide on how to contribute, some pointers for writing and structure on various file types and the style in which contributors write.
+
+### Additional
+
+This project is intended to focus on data rather than actual content, eventually forming the basis to create a static space mapping linking movies, music, people, venues, games, etc. with each other.
