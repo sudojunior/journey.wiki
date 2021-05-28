@@ -7,4 +7,4 @@ Welcome to the journey wiki!
 
 ---
 
-- [Concept Transcript Page for RWBY V1E1](./Concept-Page:-RWBY-V1E1-Ruby-Rose)
+- [Concept Transcript Page for RWBY V1E1](./Concept-Page-_-RWBY-V1E1-Ruby-Rose)
