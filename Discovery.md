@@ -78,8 +78,15 @@ Options are being explored to use a Google Sheet (or similar software) to handle
 - Wrath of Man (Guy Richie / 2021)
 - Suicide Squad
 - The Suicide Squad (2021)
-- The Dark Knight
+- Batman (The Nolan Trilogy)
+  - Batman Begins (2005)
+  - The Dark Knight (2008)
+  - The Dark Knight Rises (2012)
 - MORTAL KOMBAT (2021)
+- Jojo Rabbit (2019)
+  - Heroes - David Bowie as Helden (DE)
+- Justice League (2017, Zack Snyder and Joss Whedon) - 1h59m
+  - The Synder Cut (2021, Zack Snyder) - 4h2m (Google) / 8h18m (Amazon)
 
 ## Music (/music/:year/:artist/:title)
 
