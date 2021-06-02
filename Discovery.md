@@ -253,6 +253,7 @@ Options are being explored to use a Google Sheet (or similar software) to handle
 | How to deal with hate | Madilyn | Jan 23rd, 2021 | [YouTube](https://youtu.be/rW5zJgsZZuk) |
 | Count To Three | The Chalkeaters, The Stupendium, Ellen McLain | Mar 29, 2021 | [YouTube](https://youtu.be/jpw2ebhTSKs), [Spotify](https://open.spotify.com/track/6E3TudlZucyt2fxE8Ljgw6) |
 | On My Way | Alan Walker, Sabrina Carpenter, Farruko | Mar 21, 2019 (YouTube Premier) | [YouTube](https://youtu.be/dhYOPzcsbGM) |
+| Why | Sabrina Carpenter | Jul 20, 2017 | [YouTube](https://youtu.be/4qeaBFFq3to) |
 
 #### Covers / Live / Mashups
 
