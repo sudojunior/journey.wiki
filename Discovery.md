@@ -454,6 +454,7 @@ Options are being explored to use a Google Sheet (or similar software) to handle
 | Shape of You | Ed Sheeran | Jan 6, 2017 | [YouTube (OMV)](https://youtu.be/JGwWNGJdvx8) |
 | Good Life | Kehlani & G-Easy | Mar 17, 2017 | [YouTube (OMV)](https://youtu.be/FG9M0aEpJGE) |
 | Coffee | Beabadoobee | 2017 (Spotify); Mar 26, 2020 (YouTube) | [YouTube (OMV)](https://youtu.be/C6CeA6vRtW4) |
+| On Our Own | Showtek & Brooks ft. Natalie Major | Mar 31, 2017 | [YouTube (OLV)](https://youtu.be/5OfMAS0Zgvw) |
 | Dusk Til Dawn | ZAYN ft. Sia | Sep 8, 2017 (Wikipedia); 2018 (Google) | [YouTube (OMV)](https://youtu.be/tt2k8PGm-TI) |
 | Perfect | Ed Sheeran | Sep 26, 2017 | [YouTube (OMV)](https://youtu.be/2Vv-BfVoq4g) |
 | Legends Never Die | Against The Current | 2017 | [YouTube](https://youtu.be/r6zIGXun57U) |
