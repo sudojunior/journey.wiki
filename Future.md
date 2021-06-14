@@ -4,7 +4,8 @@
     > Timeline chronology will require a custom list to be crafted. 
 - Fallback attempt to find record links
   1. Focus on using document parameters (author, title, year)
-  2. Fallback to using URL destructuring (:year, :category, :author, :title)
+  2. Fallback to using URL destructuring (:lang, :year, :category, :author, :title)
+  3. Check for existence of `/:lang/-/:category/*` in place of `:year`, likely to be used for genre pages (i.e. Nightcore)
 - Networked record time travel
   - Event (/events) recurrence
   - Film (/films), Book (/books), Show (/shows), Video Games (/games) franchise tracking
