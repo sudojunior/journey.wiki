@@ -23,7 +23,7 @@ It needs to happen, question is how would it support locales?
 
 ```html
 {% assign language = page.url | split: "/" | first %}
-{{ site.data.i18n.error_page[language] }}
+{{ site.data.i18n[language].error_page }}
 ```
 
 ### Subtitles / Captions to video and/or audio content
