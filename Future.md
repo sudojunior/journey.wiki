@@ -63,6 +63,21 @@ Liquid::Template.register_tag("captions", Jekyll::CaptionsTagBlock)
 - `{m:ss-m:ss}` - means the time in which it happened (from and to)
   The general consensus is to keep the timestamp as short as possible while allowing the *yet to be* parser determine where and when the line should appear. However, if a transcript goes into hours, then some adaptations may be required.
 
+#### transcript generation
+
+Implying `transcript` is an array of consistent entries with keys for from, to, speaker and line.
+
+_Using nunjucks syntax._
+
+```
+{% set prevSpeaker = "" %}
+{% for entry in transcript %}
+{{ entry.from }} -> {{ entry.to }}
+{% if entry.speaker != prevSpeaker %}<v {{ entry.speaker }}> {% endif %}{{ entry.line }}
+
+{% endfor %}
+```
+
 ### Misc
 
 ```html
