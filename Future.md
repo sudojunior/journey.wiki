@@ -73,8 +73,8 @@ _Using nunjucks syntax._
 {% set prevSpeaker = "" %}
 {% for entry in transcript %}
 {{ entry.from }} -> {{ entry.to }}
-{% if entry.speaker != prevSpeaker %}<v {{ entry.speaker }}> {% endif %}{{ entry.line }}
-
+{% if ![prevSpeaker, "~"].includes(entry.speaker) -%}
+<v {{ entry.speaker }}> {% set prevSpeaker = entry.speaker %}{% endif %}{{ entry.line }}
 {% endfor %}
 ```
 
