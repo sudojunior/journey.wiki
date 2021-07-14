@@ -1,7 +1,7 @@
 ## Project Name?
 
 - `journey` can refer to the exploration of an unknown to discover something new.
-  Can also be `voyage` which links back to liquid as the underlying template engine.
+- `voyage` which links back to liquid as the underlying *current* template engine.
 - `aimsigh` is Irish for 'find' / 'locate', 'discover' or 'source'
 
 ## API
