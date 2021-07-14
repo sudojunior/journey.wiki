@@ -136,27 +136,23 @@ For `:person` to encompass an individual; group or organization, it would be bet
 
 The decision to make it *seasons* or *series* is likely to make template programming harder if both are chosen to be implemented *somehow*. To further complicate things here, [RWBY](https://roosterteeth.com/series/rwby) refers to *series* in the url... but *volumes* on the page and in context of lore.
 
+For multipart episodes / chapters, should they be compiled under the same title or have their own page? (For spreadsheet sake, it is much easier to index all entries by their intended title, but may cause problems if an episode title is repeated within such continuity of a show.)
+
 ```
-~ v1
 /:lang/shows/:year
   /index.md
-  /:show_director
-    /inedx.md
-    /:episode_title.md
-    /:n -> ./:episode_title.md
-~ v2
-/:lang/shows/:year
-  /index.md
-  /:show_director
+  /:show_director | /:show_runner
     /index.md
     /:show_title
       /index.md
+    ? /S{#}E{#} -> ./episode/:title
       /episodes
         /:title
         /:n -> ./:title
       /(seasons|series)
-        /:(season|series)
-        /:n -> ./:(season|series)?
+        /:n | /:title
+        ? /episode/:n -> /episode/:title?
+        # episode no. within (current / target) scope, likely to not be included if the episode can be found directly from a key entry
 ```
 
 ### Video Games
@@ -180,6 +176,7 @@ Unknown what *studio* should be, there can a possibility where multiple develope
 
 - YouTube
 - Vimeo
+- Twitch?
 
 ## Films
 
@@ -192,6 +189,7 @@ Unknown what *studio* should be, there can a possibility where multiple develope
 - HBO Max
 - CBS All Access
 - Britbox
+- VRV?
 
 ## Games
 
