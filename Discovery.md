@@ -1,7 +1,6 @@
-*Index by release date. If `nil` or blank, move to the end of the table.*
+## This list is no longer being used, please refer to the [Google Sheet](https://docs.google.com/spreadsheets/d/1pvlyYLuQHDpt453imVJB0eTXPBQqQryCZaJromQ61k8/edit?usp=sharing)
 
-Options are being explored to use a Google Sheet (or similar software) to handle the entry tracking.
-> Use of such a system would help with tracking requested entries and translation progress.
+*Index by release date. If `nil` or blank, move to the end of the table.*
 
 ## Books (/books/:year/:??/:title)
 
